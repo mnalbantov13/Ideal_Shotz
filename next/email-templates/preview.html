@@ -1,0 +1,12 @@
+<!DOCTYPE html><meta charset="UTF-8"><title>Email preview</title><body style="margin:0;background:#070606">
+<script src="../mail.js"></script>
+<script>
+const frame = "<div style=\"margin:0;padding:24px 10px;background:#070606\">\n<div style=\"max-width:620px;margin:0 auto\">\n{{{body_html}}}\n</div>\n</div>\n";
+const show = html => document.body.insertAdjacentHTML('beforeend', frame.replace('{{{body_html}}}', html));
+show(ISMail.booking({ service: 'Weddings', pack: 'Full day', price: 'from €990', date: '2027-06-12', place: 'Sofia, Hotel Marinela', extras: ['Video', 'Drone footage', 'Pre-wedding session'],
+  answers: [['How much of the day', 'Full day'], ['Guests', '90']], note: 'We would love some photos at sunset by the lake.', name: 'Maria Ivanova', phone: '+359 88 123 4567', email: 'maria@example.com' }));
+show(ISMail.booking({ service: 'Property & drone', pack: 'Custom package', custom: true, price: 'Individual offer', date: '2027-03-02', place: 'Boyana, Sofia', extras: ['Drone photos', 'Photos at dusk with the lights on'],
+  customText: 'A three-floor house. I need about 50 photos and a short video for the agency site.', answers: [['What should we shoot', 'A house for sale'], ['How big is it', 'Over 250 m²']], note: '', name: 'Georgi Petrov', phone: '+359 88 765 4321', email: 'georgi@example.com' }));
+show(ISMail.prom({ school: "High School 'Hristo Botev'", year: '2027', students: '24', pack: 'Silver', perPerson: '€80', total: '€1920', extras: ['Drone footage'], note: 'We would like the night shoot in the city centre.', name: 'Maria Ivanova', phone: '+359 88 123 4567', email: 'maria@example.com' }));
+show(ISMail.contact({ name: 'Ivan Dimitrov', phone: '+359 88 111 2233', email: 'ivan@example.com', note: 'Do you also shoot outside Bulgaria?' }));
+</script>

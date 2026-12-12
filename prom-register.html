@@ -1,316 +1,79 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="pre">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Prom Registration | Ideal Shotz</title>
-    <link rel="stylesheet" href="styles.css?v=1.0.67">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
-    <script type="text/javascript"
-        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
-    </script>
-    <script type="text/javascript">
-    (function(){
-        emailjs.init({
-            publicKey: "ypLtPGxmSdgzAI-mK",
-        });
-    })();
-    </script>
-    <!-- Google tag (GA4) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-KXD5F6D2EL"></script>
-    <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-
-    gtag('config', 'G-KXD5F6D2EL');
-    </script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070606">
+<title>Prom registration | Ideal Shotz</title>
+<meta name="description" content="Register your class for prom photography with Ideal Shotz: pick a package, enter the number of students and see the total before you send.">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://idealshotz.com/prom-register.html">
+<link rel="alternate" hreflang="en" href="https://idealshotz.com/prom-register.html">
+<link rel="alternate" hreflang="bg" href="https://idealshotz.com/bg/prom-register.html">
+<link rel="alternate" hreflang="x-default" href="https://idealshotz.com/prom-register.html">
+<link rel="icon" type="image/png" href="assets/mark-white.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Ideal Shotz">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Prom registration | Ideal Shotz">
+<meta property="og:description" content="Register your class for prom photography with Ideal Shotz: pick a package, enter the number of students and see the total before you send.">
+<meta property="og:url" content="https://idealshotz.com/prom-register.html">
+<meta property="og:image" content="https://idealshotz.com/images/Prom_Hero.webp">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "@id": "https://idealshotz.com/#business", "name": "Ideal Shotz", "url": "https://idealshotz.com/", "image": "https://idealshotz.com/assets/mark-white.png", "logo": "https://idealshotz.com/assets/mark-white.png", "telephone": "+359879947120", "email": "shotz.ideal@gmail.com", "priceRange": "€€", "description": "A team of four photographers based in Sofia, Bulgaria: weddings, proms, baptisms, parties, corporate events, cars, portraits and property.", "address": {"@type": "PostalAddress", "addressLocality": "Sofia", "addressCountry": "BG"}, "areaServed": [{"@type": "City", "name": "Sofia"}, {"@type": "Country", "name": "Bulgaria"}], "knowsLanguage": ["bg", "en"], "foundingDate": "2021", "sameAs": ["https://www.instagram.com/ideal_shotz/", "https://www.tiktok.com/@ideal_shotz", "https://www.facebook.com/people/Ideal-Shotz/100094473528096/"], "founder": [{"@type": "Person", "name": "Stefan Ivanov", "jobTitle": "Photographer", "sameAs": ["https://www.instagram.com/st.ivanov_/"]}, {"@type": "Person", "name": "Martin Nalbantov", "jobTitle": "Photographer", "sameAs": ["https://www.instagram.com/m.nalbantovv/"]}, {"@type": "Person", "name": "Filip Ivanov", "jobTitle": "Photographer", "sameAs": ["https://www.instagram.com/phillipivanov/"]}, {"@type": "Person", "name": "Hristo Gergov", "jobTitle": "Photographer", "sameAs": ["https://www.instagram.com/h.gergovv/"]}]}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=1797103730">
 </head>
-<body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <ul class="nav-list">
-                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
-                <li class="nav-item"><a href="prom.html" class="nav-link">Prom</a></li>
-                <li class="nav-item logo-item">
-                    <a href="index.html"><img src="images/Logo-04-1.png" alt="Ideal Shotz Logo" class="nav-logo"></a>
-                </li>
-                <li class="nav-item"><a href="gallery.html" class="nav-link">Gallery</a></li>
-                <li class="nav-item"><a href="contact.html" class="nav-link">Contact</a></li>
-            </ul>
-            <!-- Language Switcher -->
-            <div class="language-switcher">
-                <div class="lang-toggle" onclick="toggleLanguageMenu()">
-                    <span class="flag">🇬🇧</span>
-                    <span class="lang-text">EN</span>
-                    <i class="fas fa-chevron-down"></i>
-                </div>
-                <div class="lang-menu" id="langMenu">
-                    <a href="prom-register.html" class="lang-option active">
-                        <span class="flag">🇬🇧</span>
-                        <span class="lang-name">English</span>
-                    </a>
-                    <a href="bg/prom-register.html" class="lang-option">
-                        <span class="flag">🇧🇬</span>
-                        <span class="lang-name">Български</span>
-                    </a>
-                </div>
-            </div>
-            <div class="hamburger" id="hamburger">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
+<body class="is-loading" data-page="services">
+
+<main>
+  <section class="page-hero bk-hero">
+    <img src="images/Prom_Hero.webp" alt="A graduating class celebrating">
+    <header class="page-head">
+      <p class="label"><a href="prom.html">Proms</a> / Registration</p>
+      <h1 class="h-svc" style="margin-top:18px">Register your <em>class.</em></h1>
+      <p class="lead">Two minutes now, and your class has a place in our calendar. We call you back to plan the three shoots.</p>
+    </header>
+  </section>
+  <section class="sec bk">
+    <div>
+      <form class="form" id="form" data-kind="prom" novalidate>
+        <div class="bk-step" role="group"><h3 class="bk-h"><span>01</span>Pick a package</h3>
+          <div class="pks"><label class="pk"><input type="radio" name="package" value="bronze" data-i="0" data-show="Bronze" required><span><b>Bronze</b><i><small>from</small> €50 <small>per person</small></i><ul><li><b>3 photoshoots:</b> day, night and from the prom</li><li><b>Location:</b> of your choice (outdoor)</li><li>Number of edited photos of your choice</li><li>All shots in digital format</li></ul></span></label><label class="pk"><input type="radio" name="package" value="silver" data-i="1" data-show="Silver" required checked><span><small class="pk-tag">Most popular</small><b>Silver</b><i><small>from</small> €80 <small>per person</small></i><ul><li><b>Everything from the Bronze package</b></li><li>Album creation with 2 pages per person</li><li>Free copies for the class teacher and principal</li><li>Option to provide contact details (phone, Instagram, Facebook)</li><li>Option for a personal quote in the album</li></ul></span></label><label class="pk"><input type="radio" name="package" value="gold" data-i="2" data-show="Gold" required><span><b>Gold</b><i><small>from</small> €110 <small>per person</small></i><ul><li><b>Everything from the Silver package</b></li><li>Video recording with messages for the class</li><li>Option to record video from the graduation / prom</li><li>QR code integration to videos in the album</li></ul></span></label><label class="pk any"><input type="radio" name="package" value="custom" data-i="custom" data-price="Individual offer" data-price-en="Individual offer" data-show="Custom package" required><span><b>Custom package</b><small>Tick everything you want, describe it, and we send you an offer made for you.</small></span></label></div>
+          <div class="f-checks" id="extras"><p><span class="x-add">Add to it</span><span class="x-all">What should it include</span></p><div><label class="chk" data-in="1,2"><input type="checkbox" name="extras" value="Class album" data-l="Extras"><span>Class album</span></label><label class="chk" data-in="1,2"><input type="checkbox" name="extras" value="Album copies for the class teacher and principal" data-l="Extras"><span>Album copies for the class teacher and principal</span></label><label class="chk" data-in="1,2"><input type="checkbox" name="extras" value="Personal quote and contacts in the album" data-l="Extras"><span>Personal quote and contacts in the album</span></label><label class="chk" data-in="2"><input type="checkbox" name="extras" value="Video with messages for the class" data-l="Extras"><span>Video with messages for the class</span></label><label class="chk" data-in="2"><input type="checkbox" name="extras" value="Video from the prom night" data-l="Extras"><span>Video from the prom night</span></label><label class="chk" data-in="2"><input type="checkbox" name="extras" value="QR codes to the videos in the album" data-l="Extras"><span>QR codes to the videos in the album</span></label><label class="chk" data-in=""><input type="checkbox" name="extras" value="Drone footage" data-l="Extras"><span>Drone footage</span></label><label class="chk" data-in=""><input type="checkbox" name="extras" value="An extra photoshoot" data-l="Extras"><span>An extra photoshoot</span></label><label class="chk" data-in=""><input type="checkbox" name="extras" value="Individual portraits of every graduate" data-l="Extras"><span>Individual portraits of every graduate</span></label><label class="chk" data-in=""><input type="checkbox" name="extras" value="Printed photos" data-l="Extras"><span>Printed photos</span></label><label class="chk" data-in=""><input type="checkbox" name="extras" value="Short clips for Instagram and TikTok" data-l="Extras"><span>Short clips for Instagram and TikTok</span></label></div></div>
+          <label id="customBox" hidden>Describe what you want<textarea name="custom" data-l="Custom package request" rows="4" placeholder="What you need, for how long, where, anything that matters to you…"></textarea></label>
+          <p class="f-hint">Prices are per person. The prices shown are starting prices. Travel outside Sofia, extra hours and extras are added on top. You always get the final price before you confirm anything. <a href="prom.html#packages">Compare the packages</a></p>
         </div>
-    </nav>
-
-    <!-- Registration Header -->
-    <section class="page-header prom-register-hero">
-        <div class="container">
-            <h1>Prom registration</h1>
-            <p>Fill out the form below and we'll get in touch with you</p>
+        <div class="bk-step" role="group"><h3 class="bk-h"><span>02</span>The class</h3>
+          <label>School name<input name="schoolName" placeholder="E.g. High School 'Hristo Botev'" required></label>
+          <div class="f-row"><label>Graduation year<select name="graduationYear" required><option value="">Select year</option><option>2027</option><option>2028</option><option>2029</option><option>2030</option><option>2031</option></select></label>
+            <label>Graduating students<input type="number" name="studentCount" id="count" inputmode="numeric" min="1" placeholder="E.g. 25" required></label></div>
         </div>
-    </section>
-
-    <!-- Registration Form -->
-    <section class="prom-register-section">
-        <div class="reg-wrap">
-            <form id="promRegisterForm" class="reg-form">
-                <fieldset class="reg-section">
-                    <legend class="reg-heading">Your details</legend>
-                    <div class="reg-fields">
-                        <div class="reg-row">
-                            <div class="reg-field">
-                                <label for="firstName">First name</label>
-                                <input type="text" id="firstName" name="firstName" autocomplete="given-name" required>
-                            </div>
-                            <div class="reg-field">
-                                <label for="lastName">Last name</label>
-                                <input type="text" id="lastName" name="lastName" autocomplete="family-name" required>
-                            </div>
-                        </div>
-                        <div class="reg-field">
-                            <label for="email">Email</label>
-                            <input type="email" id="email" name="email" autocomplete="email" required>
-                        </div>
-                        <div class="reg-field">
-                            <label for="phone">Phone number</label>
-                            <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="+359" required>
-                        </div>
-                    </div>
-                </fieldset>
-
-                <fieldset class="reg-section">
-                    <legend class="reg-heading">School</legend>
-                    <div class="reg-fields">
-                        <div class="reg-field">
-                            <label for="schoolName">School name</label>
-                            <input type="text" id="schoolName" name="schoolName" placeholder="E.g. High School 'Hristo Botev'" required>
-                        </div>
-                        <div class="reg-row">
-                            <div class="reg-field">
-                                <label for="graduationYear">Graduation year</label>
-                                <select id="graduationYear" name="graduationYear" required>
-                                    <option value="">Select year</option>
-                                    <option value="2026">2026</option>
-                                    <option value="2027">2027</option>
-                                    <option value="2028">2028</option>
-                                    <option value="2029">2029</option>
-                                    <option value="2030">2030</option>
-                                </select>
-                            </div>
-                            <div class="reg-field">
-                                <label for="studentCount">Graduating students</label>
-                                <input type="number" id="studentCount" name="studentCount" inputmode="numeric" min="1" placeholder="E.g. 25" required>
-                            </div>
-                        </div>
-                    </div>
-                </fieldset>
-
-                <fieldset class="reg-section">
-                    <legend class="reg-heading">Package</legend>
-                    <div class="reg-fields">
-                        <div class="reg-packages">
-                            <label class="reg-package reg-package--bronze">
-                                <input type="radio" name="package" value="bronze" required>
-                                <span class="reg-package-name">Bronze</span>
-                                <span class="reg-package-price">€50</span>
-                                <span class="reg-package-bgn">97.79лв</span>
-                            </label>
-                            <label class="reg-package reg-package--silver">
-                                <input type="radio" name="package" value="silver" required>
-                                <span class="reg-package-name">Silver</span>
-                                <span class="reg-package-price">€75</span>
-                                <span class="reg-package-bgn">146.69лв</span>
-                            </label>
-                            <label class="reg-package reg-package--gold">
-                                <input type="radio" name="package" value="gold" required>
-                                <span class="reg-package-name">Gold</span>
-                                <span class="reg-package-price">€100</span>
-                                <span class="reg-package-bgn">195.58лв</span>
-                            </label>
-                        </div>
-                        <p class="reg-hint">Prices are per person. <a href="prom.html">See what each package includes</a></p>
-                        <div class="reg-total" id="packageSummary" hidden>
-                            <span id="summaryLabel"></span>
-                            <span class="reg-total-amount">
-                                <strong id="summaryTotal"></strong>
-                                <small id="summaryTotalBgn"></small>
-                            </span>
-                        </div>
-                    </div>
-                </fieldset>
-
-                <div class="reg-section">
-                    <div class="reg-field">
-                        <label for="additionalInfo">Notes or special requests <span class="reg-optional">(optional)</span></label>
-                        <textarea id="additionalInfo" name="additionalInfo" rows="4" placeholder="Anything we should know about your class or the day"></textarea>
-                    </div>
-                </div>
-
-                <button type="submit" class="reg-submit">Send registration</button>
-            </form>
-
-            <div id="successMessage" class="reg-success" hidden>
-                <h2>Thank you for registering!</h2>
-                <p>Your registration has been sent. We'll be in touch with you soon.</p>
-                <a href="prom.html">Back to packages</a>
-            </div>
+        <div class="bk-step" role="group"><h3 class="bk-h"><span>03</span>About you</h3>
+          <div class="f-row"><label>First name<input name="firstName" autocomplete="given-name" placeholder="E.g. Maria" required></label>
+          <label>Last name<input name="lastName" autocomplete="family-name" placeholder="E.g. Ivanova" required></label></div>
+        <div class="f-row"><label>Email<input type="email" name="email" autocomplete="email" placeholder="name@example.com" required></label>
+          <label>Phone number<input type="tel" name="phone" autocomplete="tel" placeholder="+359 88 123 4567" required></label></div>
+          <label>Notes or special requests <span class="opt">optional</span><textarea name="additionalInfo" rows="4" placeholder="Anything we should know about your class or the day"></textarea></label>
         </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>Ideal Shotz</h3>
-                    <div class="social-links">
-                        <a href="https://www.instagram.com/ideal_shotz/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
-                        <a href="https://www.facebook.com/people/Ideal-Shotz/100067024976977/" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook"></i></a>
-                        <a href="https://www.tiktok.com/@ideal_shotz" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
-                        <a href="mailto:shotz.ideal@gmail.com"><i class="fas fa-envelope"></i></a>
-                    </div>
-                </div>
-                <div class="footer-section">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="index.html">Home</a></li>
-                        <li><a href="prom.html">Prom</a></li>
-                        <li><a href="gallery.html">Gallery</a></li>
-                        <li><a href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-                <div class="footer-section">
-                    <h4>Contact</h4>
-                    <div class="contact-info">
-                        <p><i class="fas fa-phone"></i> <span><a href="tel:+359879947120">+359 879 947 120</a><br><a href="tel:+359887705777">+359 887 705 777</a></span></p>
-                        <p><i class="fas fa-envelope"></i> <a href="mailto:shotz.ideal@gmail.com">shotz.ideal@gmail.com</a></p>
-                        <p><i class="fas fa-location-dot"></i> Sofia, Bulgaria</p>
-                    </div>
-                </div>
-            </div>
-            <div class="footer-bottom">
-                <p>&copy; <span class="footer-year">2026</span> Ideal Shotz. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="script.js?v=1.0.67"></script>
-    <script>
-        // Package prices; `label` is the package name sent in the email
-        const packagePrices = {
-            bronze: { label: 'Bronze Package - €50 (97.79лв) per person', priceEur: 50, priceBgn: 97.79 },
-            silver: { label: 'Silver Package - €75 (146.69лв) per person', priceEur: 75, priceBgn: 146.69 },
-            gold: { label: 'Gold Package - €100 (195.58лв) per person', priceEur: 100, priceBgn: 195.58 }
-        };
-
-        const form = document.getElementById('promRegisterForm');
-        const studentCountInput = document.getElementById('studentCount');
-        const submitButton = form.querySelector('.reg-submit');
-
-        function formatEur(eur) {
-            return `€${eur}`;
-        }
-
-        function getSelectedPackage() {
-            const checked = form.querySelector('input[name="package"]:checked');
-            return checked ? packagePrices[checked.value] : null;
-        }
-
-        // Show the class total once a package and the number of students are known
-        function updatePackageSummary() {
-            const pkg = getSelectedPackage();
-            const count = parseInt(studentCountInput.value) || 0;
-            const summary = document.getElementById('packageSummary');
-
-            if (pkg && count > 0) {
-                document.getElementById('summaryLabel').textContent = `Total for ${count} students`;
-                document.getElementById('summaryTotal').textContent = formatEur(pkg.priceEur * count);
-                document.getElementById('summaryTotalBgn').textContent = `${(pkg.priceBgn * count).toFixed(2)}лв`;
-                summary.hidden = false;
-            } else {
-                summary.hidden = true;
-            }
-        }
-
-        form.querySelectorAll('input[name="package"]').forEach(input => input.addEventListener('change', updatePackageSummary));
-        studentCountInput.addEventListener('input', updatePackageSummary);
-
-        // Preselect the package chosen on the prom page (prom-register.html?package=silver)
-        const packageFromUrl = new URLSearchParams(window.location.search).get('package');
-        if (Object.prototype.hasOwnProperty.call(packagePrices, packageFromUrl)) {
-            form.querySelector(`input[name="package"][value="${packageFromUrl}"]`).checked = true;
-        }
-
-        // Form submission
-        form.addEventListener('submit', function(e) {
-            e.preventDefault();
-
-            const pkg = getSelectedPackage();
-            const count = parseInt(studentCountInput.value) || 0;
-
-            submitButton.disabled = true;
-            submitButton.textContent = 'Sending…';
-
-            // Send email using EmailJS with template variables
-            emailjs.send('service_2l2impe', 'template_prom_reg', {
-                first_name: document.getElementById('firstName').value,
-                last_name: document.getElementById('lastName').value,
-                email: document.getElementById('email').value,
-                phone: document.getElementById('phone').value,
-                school_name: document.getElementById('schoolName').value,
-                graduation_year: document.getElementById('graduationYear').value,
-                student_count: studentCountInput.value,
-                package_name: pkg.label,
-                price_per_person: `${formatEur(pkg.priceEur)} (${pkg.priceBgn}лв)`,
-                total_price: `${formatEur(pkg.priceEur * count)} (${(pkg.priceBgn * count).toFixed(2)}лв) for ${count} students`,
-                additional_info: document.getElementById('additionalInfo').value || 'No additional information provided'
-            }).then(function(response) {
-                console.log('SUCCESS!', response.status, response.text);
-                form.hidden = true;
-                const success = document.getElementById('successMessage');
-                success.hidden = false;
-                success.scrollIntoView({ behavior: 'smooth', block: 'center' });
-            }, function(error) {
-                console.error('FAILED...', error);
-                submitButton.disabled = false;
-                submitButton.textContent = 'Send registration';
-                alert('An error occurred while submitting the form. Please try again or contact us directly.\n\nError: ' + (error.text || error.message || JSON.stringify(error)));
-            });
-        });
-
-        // Windows can't show flag emojis, so swap them for Twemoji images there.
-        // Loaded only on Windows, after the page has rendered, so it never blocks the page.
-        if (navigator.platform.includes('Win') || navigator.userAgent.includes('Windows')) {
-            const twemojiScript = document.createElement('script');
-            twemojiScript.src = 'https://cdn.jsdelivr.net/npm/@twemoji/api@15.1.0/dist/twemoji.min.js';
-            twemojiScript.crossOrigin = 'anonymous';
-            twemojiScript.onload = () => twemoji.parse(document.body, { folder: 'svg', ext: '.svg' });
-            document.head.appendChild(twemojiScript);
-        }
-    </script>
+        <p class="f-err" id="ferr" hidden>Please fill in every field and choose a package.</p>
+        <button class="btn solid" type="submit">Send registration</button>
+      </form>
+      <p class="f-msg" id="fmsg" hidden></p>
+    </div>
+    <aside class="bk-side"><div class="tk" data-rv>
+        <p class="tk-top"><span>Ideal Shotz</span><span>Your booking</span></p>
+        <h3>Proms</h3>
+        <dl><div><dt>Package</dt><dd id="sumPack">—</dd></div><div><dt>Students</dt><dd id="sumN">—</dd></div><div><dt>Total</dt><dd id="sumTotal">—</dd></div></dl>
+        <p class="tk-note">Starting prices. Sending this is free and not binding: we call you within a day to plan the shoots and confirm the final price.</p>
+      </div><div class="reach sm"><div><h4>Rather talk?</h4><a href="tel:+359879947120">+359 87 994 7120</a><a href="mailto:shotz.ideal@gmail.com">shotz.ideal@gmail.com</a></div></div></aside>
+  </section>
+</main>
+<footer class="foot" data-foot></footer>
+<script>window.CFG = {"lang": "en", "R": "", "S": "", "phone1": ["+359 87 994 7120", "+359879947120"], "email": "shotz.ideal@gmail.com", "t": {"menu": "Menu", "close": "Close", "book": "Book a shoot", "nav": [["index.html", "Home", "home"], ["services.html", "Services", "services", [["prom.html", "Proms", "images/Thumb/Prom/Prom (13).webp", 50, "Three photoshoots, an album for the class and video messages. From €50 per person."], ["weddings.html", "Weddings", "images/Thumb/Events/Baptism (2).webp", 220, "The preparation, the ceremony, the portraits and the party, from one short ceremony to the whole day."], ["baptism.html", "Baptisms", "images/Thumb/Events/Baptism (3).webp", 130, "The ritual in the church, the family portraits and the celebration after."], ["birthdays.html", "Birthdays & parties", "photos/_thumbs/_site/parties-top.webp", 110, "Kids' parties, 18th birthdays, anniversaries and private celebrations."], ["events.html", "Events", "images/Thumb/Events/StartS (2).webp", 120, "Conferences, company parties, launches, festivals and car shows."], ["cars.html", "Cars", "images/Thumb/Cars/Mercedes C63S (3).webp", 80, "The hero frame, the details, the interior and the stance, on a location that suits the car."], ["portraits.html", "Portraits", "images/Thumb/People/Iva (2).webp", 110, "Personal, couple, family and business sessions, outdoors or in the city."], ["drone.html", "Property & drone", "photos/_thumbs/property/New apartment = Нов апартамент/2.webp", 130, "Interior photos of apartments and houses for sale, with drone footage when the property deserves it."]], {"label": "What we shoot", "all": "All services and prices", "frm": "from"}], ["gallery.html", "Gallery", "gallery"], ["about.html", "About us", "about"], ["contact.html", "Contact", "contact"]], "call": "Call us", "write": "Write to us", "follow": "Follow", "city": "Sofia, Bulgaria", "rights": "All rights reserved.", "view": "VIEW", "prev": "Previous photo", "next": "Next photo", "viewer": "Photo viewer", "cats": "All", "photos": "photos", "open": "Open photo"}, "other": "bg/prom-register.html", "book": "#form"};</script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="vendor/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script><script src="core.js?v=1797103730"></script><script>window.FORM = {"send": "Send registration", "sending": "Sending…", "ok": "Thank you for registering! We will call you within a day to plan your shoots.", "fail": "The registration could not be sent. Please call us or write to shotz.ideal@gmail.com.", "names": {"prom": "Proms", "weddings": "Weddings", "baptism": "Baptisms", "birthdays": "Birthdays & parties", "events": "Events", "cars": "Cars", "portraits": "Portraits", "drone": "Property & drone"}, "prices": {"bronze": 50, "silver": 80, "gold": 110}, "total": "Total for {n} students"};</script><script src="mail.js?v=1797103730"></script><script src="forms.js?v=1797103730"></script>
 </body>
 </html>

@@ -1,0 +1,30 @@
+# Ideal Shotz
+
+> Ideal Shotz is a team of four photographers based in Sofia, Bulgaria, working since 2021. They photograph proms, weddings, baptisms, birthdays and parties, corporate events, cars, portraits and property, in Sofia, across Bulgaria and abroad. The site is in English, with a Bulgarian version under /bg/.
+
+- Phone: +359 87 994 7120
+- Email: shotz.ideal@gmail.com
+- Based in: Sofia, Bulgaria. Travels anywhere; travel outside Sofia is charged on top.
+- Languages: Bulgarian, English
+- Prices are starting prices in euro. Travel outside Sofia, extra hours and extras are added on top. The client gets the final price before confirming.
+- Every service also offers a custom package: the client describes what they need and receives an individual offer.
+- Every shoot is done by one of the four founders. Ideal Shotz never sends an outside photographer.
+
+## Services and starting prices
+
+- [Proms (Балове)](https://idealshotz.com/prom.html): Three photoshoots, an album for the class and video messages. From €50 per person. Packages: Bronze from €50 per person, Silver from €80 per person, Gold from €110 per person.
+- [Weddings (Сватби)](https://idealshotz.com/weddings.html): The preparation, the ceremony, the portraits and the party, from one short ceremony to the whole day. Packages: Ceremony from €220, Full day from €990, Full day + album from €1500.
+- [Baptisms (Кръщенета)](https://idealshotz.com/baptism.html): The ritual in the church, the family portraits and the celebration after. Packages: Ritual from €130, Ritual + celebration from €210, With album from €330.
+- [Birthdays & parties (Рождени дни и партита)](https://idealshotz.com/birthdays.html): Kids' parties, 18th birthdays, anniversaries and private celebrations. Packages: Short from €110, Party from €160, Whole party from €240.
+- [Events (Събития)](https://idealshotz.com/events.html): Conferences, company parties, launches, festivals and car shows. Packages: One hour from €120, Two hours from €190, Half day from €350.
+- [Cars (Автомобили)](https://idealshotz.com/cars.html): The hero frame, the details, the interior and the stance, on a location that suits the car. Packages: Essential from €80, Full set from €150, Full set + rolling from €250.
+- [Portraits (Портрети)](https://idealshotz.com/portraits.html): Personal, couple, family and business sessions, outdoors or in the city. Packages: Mini from €110, Classic from €150, Extended from €210.
+- [Property & drone (Имоти и дрон)](https://idealshotz.com/drone.html): Interior photos of apartments and houses for sale, with drone footage when the property deserves it. Packages: Apartment from €130, House from €220, Property film from €450.
+
+## Pages
+
+- [All services and prices](https://idealshotz.com/services.html)
+- [Gallery](https://idealshotz.com/gallery.html)
+- [About the team](https://idealshotz.com/about.html)
+- [Contact and booking](https://idealshotz.com/contact.html)
+- [Bulgarian version](https://idealshotz.com/bg/)

@@ -1,0 +1,84 @@
+HOW TO CHANGE THE WEBSITE YOURSELF
+==================================
+
+After ANY change below: double-click  update.bat  and reload the website.
+
+
+1. PRICES, PACKAGES AND TEXTS  ->  next\content.json   (open it with Notepad)
+
+   Every text is written twice: "en" (English) and "bg" (Bulgarian).
+
+   Prom prices            "prices_per_person":  "bronze": 50, "silver": 75, "gold": 100
+   What a prom pack has   "prom" > "packages" > "includes"
+   A service's packages   find the service ("page": "weddings") > "packages"
+        "name"         the name of the package
+        "price"        a number in euro, e.g. 350     or  null  to show "On request"
+        "most_booked"  true on the one that should be highlighted (keep it the middle one)
+        "includes"     the bullet points
+   "from_price"           the "From EUR ..." shown on the home and services pages (null = hidden)
+   "intro", "heading"     the texts on top of the service page (the 2nd part of the heading is underlined)
+   "steps"                the "How it works" steps
+   "photo"                the big photo on top of the page
+
+   Rules so nothing breaks:
+     - keep the quotes "..." around texts, and the commas at the end of lines
+     - numbers have no quotes and no EUR sign:   "price": 350,
+     - if you make a typo, update.bat tells you the line number. Fix it and run again.
+
+
+2. PHOTOS  ->  the  photos  folder
+
+   photos\portraits\Maria\            <- make a folder with the album name, drop the photos in it
+   photos\weddings-family\Ani and Ivo = Ани и Иво\      <- name in both languages:  English = Български
+
+   Categories: proms, weddings-family, events, car-shows, cars, portraits, property, drone, travel
+
+   - JPG, PNG or WEBP, any size. update.bat makes them web-sized for you.
+   - Your original files are moved to photos\_originals (a backup, not part of the website).
+   - A new album appears first in its category.
+   - A folder with the name of an album that already exists (e.g. photos\portraits\Iva) adds photos to that album.
+   - Photos are shown in file-name order (1, 2, 3 ... 10).
+   - To remove a photo you added: delete it from its album folder, run update.bat.
+   - To put one of your photos on top of a service page, write its path in content.json:
+        "photo": "photos/portraits/Maria/1.webp"
+
+
+BOOKING FORMS
+-------------
+Every service has its own booking page (book-weddings.html, book-cars.html ...).
+The packages and prices shown in each form come from content.json, so when you
+change a package there, the form changes too after update.bat.
+
+The questions each form asks (date, place, "Add to it" options ...) are in
+next\build.py, in the block that starts with "BOOKING: one form per service".
+Each line is one question: (kind, name, (English, Bulgarian), choices).
+Change the words between the quotes, save, and double-click update.bat.
+A "!" after the name makes the question required.
+
+EXTRAS ("Add to it") AND THE PRICE NOTE
+---------------------------------------
+Also in next\build.py, in the block "EXTRAS, CUSTOM PACKAGES, PRICE NOTE".
+Each extra is one entry: ('English', 'Bulgarian', [packages that already include it]).
+Packages are counted from 0 (0 = first package, 1 = second, 2 = third).
+[] means no package includes it, so it is always offered as an extra.
+If you change what a package includes in content.json, update these numbers too.
+The starting-price note shown under the packages is PRICE_NOTE in the same block.
+
+GOOGLE AND AI SEARCH
+--------------------
+update.bat also rewrites the page titles, the descriptions, the price data for
+Google, the questions-and-answers on each service page, sitemap.xml, robots.txt
+and llms.txt, all from content.json. Change a price once and they all follow.
+"site_url" at the top of content.json is the address the site will live at.
+
+
+PUTTING CHANGES ON THE REAL DOMAIN
+----------------------------------
+idealshotz.com shows the main folder of the GitHub repository (branch main).
+The pages you edit and test live in next/. To put your changes online:
+
+    1. in the next/ folder run:   python publish.py
+       (it builds the site and copies the pages into the main folder)
+    2. commit and push the main folder to GitHub (branch main).
+
+A few minutes after the push the domain shows the new version.

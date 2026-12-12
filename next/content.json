@@ -1,0 +1,1133 @@
+{
+  "_how": "Every text has an English (en) and a Bulgarian (bg) version. Prices are plain numbers in euro; write null to show \"On request\". After any change, double-click update.bat.",
+  "site_url": "https://idealshotz.com/",
+  "contact": {
+    "phone": "+359 87 994 7120",
+    "email": "shotz.ideal@gmail.com"
+  },
+  "prom": {
+    "prices_per_person": {
+      "bronze": 50,
+      "silver": 80,
+      "gold": 110
+    },
+    "packages": [
+      {
+        "name": "Bronze",
+        "most_popular": false,
+        "includes": {
+          "en": [
+            "<b>3 photoshoots:</b> day, night and from the prom",
+            "<b>Location:</b> of your choice (outdoor)",
+            "Number of edited photos of your choice",
+            "All shots in digital format"
+          ],
+          "bg": [
+            "<b>3 фотосесии:</b> дневна, нощна и от бала",
+            "<b>Място:</b> по избор (на открито)",
+            "Брой обработени снимки по ваш избор",
+            "Всички кадри в дигитален формат"
+          ]
+        }
+      },
+      {
+        "name": "Silver",
+        "most_popular": true,
+        "includes": {
+          "en": [
+            "<b>Everything from the Bronze package</b>",
+            "Album creation with 2 pages per person",
+            "Free copies for the class teacher and principal",
+            "Option to provide contact details (phone, Instagram, Facebook)",
+            "Option for a personal quote in the album"
+          ],
+          "bg": [
+            "<b>Всичко от Bronze пакета</b>",
+            "Изработка на албум с по 2 страници на човек",
+            "Безплатни копия за класен и директор",
+            "Възможност за предоставяне на контакти (телефон, Instagram, Facebook)",
+            "Възможност за собствен цитат в албума"
+          ]
+        }
+      },
+      {
+        "name": "Gold",
+        "most_popular": false,
+        "includes": {
+          "en": [
+            "<b>Everything from the Silver package</b>",
+            "Video recording with messages for the class",
+            "Option to record video from the graduation / prom",
+            "QR code integration to videos in the album"
+          ],
+          "bg": [
+            "<b>Всичко от Silver пакета</b>",
+            "Заснемане на видео с послания за класния",
+            "Възможност за заснемане на видео от изпращането/бала",
+            "Интегриране на QR код към видеата в албума"
+          ]
+        }
+      }
+    ]
+  },
+  "services": [
+    {
+      "page": "prom",
+      "name": {
+        "en": "Proms",
+        "bg": "Балове"
+      },
+      "card_text": {
+        "en": "Three photoshoots, an album for the class and video messages. From €{bronze} per person.",
+        "bg": "Три фотосесии, албум за класа и видео послания. От €{bronze} на човек."
+      },
+      "photo": "Prom/Prom (13).webp",
+      "gallery_category": "prom"
+    },
+    {
+      "page": "weddings",
+      "name": {
+        "en": "Weddings",
+        "bg": "Сватби"
+      },
+      "from_price": 220,
+      "card_text": {
+        "en": "The preparation, the ceremony, the portraits and the party, from one short ceremony to the whole day.",
+        "bg": "Подготовката, церемонията, портретите и празненството: от кратка церемония до целия ден."
+      },
+      "photo": "Events/Baptism (2).webp",
+      "photo_position": "50% 40%",
+      "gallery_category": "family",
+      "heading": {
+        "en": [
+          "Your wedding,",
+          "start to finish."
+        ],
+        "bg": [
+          "Сватбата ви,",
+          "от начало до край."
+        ]
+      },
+      "intro": {
+        "en": "From the first button of the dress to the last song of the night. We stay out of the way, keep an eye on the people who matter, and hand you the day exactly as it happened.",
+        "bg": "От първото копче на роклята до последната песен на вечерта. Не се пречкаме, следим хората, които са важни за вас, и ви връщаме деня точно такъв, какъвто беше."
+      },
+      "packages": [
+        {
+          "name": {
+            "en": "Ceremony",
+            "bg": "Церемония"
+          },
+          "price": 220,
+          "most_booked": false,
+          "includes": [
+            {
+              "en": "The ceremony and the congratulations, up to 2 hours",
+              "bg": "Церемонията и поздравленията, до 2 часа"
+            },
+            {
+              "en": "Couple and family portraits",
+              "bg": "Портрети на двойката и семейството"
+            },
+            {
+              "en": "One photographer",
+              "bg": "Един фотограф"
+            },
+            {
+              "en": "Online gallery",
+              "bg": "Онлайн галерия"
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Full day",
+            "bg": "Цял ден"
+          },
+          "price": 990,
+          "most_booked": true,
+          "includes": [
+            {
+              "en": "From getting ready to the first dance, 8–10 hours",
+              "bg": "От подготовката до първия танц, 8–10 часа"
+            },
+            {
+              "en": "One photographer",
+              "bg": "Един фотограф"
+            },
+            {
+              "en": "A couple session on location",
+              "bg": "Сесия на двойката на избрано място"
+            },
+            {
+              "en": "A first selection within a week",
+              "bg": "Първа селекция до една седмица"
+            },
+            {
+              "en": "Online gallery",
+              "bg": "Онлайн галерия"
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Full day + album",
+            "bg": "Цял ден + албум"
+          },
+          "price": 1500,
+          "most_booked": false,
+          "includes": [
+            {
+              "en": "Everything in Full day",
+              "bg": "Всичко от „Цял ден“"
+            },
+            {
+              "en": "Two photographers",
+              "bg": "Двама фотографи"
+            },
+            {
+              "en": "A printed wedding album",
+              "bg": "Печатен сватбен албум"
+            },
+            {
+              "en": "A pre-wedding session",
+              "bg": "Предсватбена сесия"
+            },
+            {
+              "en": "Coverage until the end of the night",
+              "bg": "Снимане до края на вечерта"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "title": {
+            "en": "We meet first",
+            "bg": "Първо се срещаме"
+          },
+          "text": {
+            "en": "Coffee or a call. You tell us the plan for the day and who must be in the photos.",
+            "bg": "На кафе или по телефона. Разказвате ни плана за деня и кой трябва да е на снимките."
+          }
+        },
+        {
+          "title": {
+            "en": "We follow the whole day",
+            "bg": "Следваме целия ден"
+          },
+          "text": {
+            "en": "From getting ready to the last dance, quietly and without staging every moment.",
+            "bg": "От подготовката до последния танц, дискретно и без да режисираме всеки миг."
+          }
+        }
+      ],
+      "recent_photos": []
+    },
+    {
+      "page": "baptism",
+      "name": {
+        "en": "Baptisms",
+        "bg": "Кръщенета"
+      },
+      "from_price": 130,
+      "card_text": {
+        "en": "The ritual in the church, the family portraits and the celebration after.",
+        "bg": "Ритуалът в храма, семейните портрети и празникът след това."
+      },
+      "photo": "Events/Baptism (3).webp",
+      "photo_position": "50% 30%",
+      "gallery_category": "family",
+      "heading": {
+        "en": [
+          "The day your family",
+          "keeps forever."
+        ],
+        "bg": [
+          "Денят, който семейството",
+          "пази завинаги."
+        ]
+      },
+      "intro": {
+        "en": "A baptism is over in an hour and remembered for a lifetime. We photograph the ritual, the godparents, the grandparents and the small hands, so one day your child can see how it all was.",
+        "bg": "Кръщенето минава за час, а се помни цял живот. Снимаме ритуала, кръстниците, бабите и дядовците и малките ръце, за да види един ден детето ви как е било всичко."
+      },
+      "packages": [
+        {
+          "name": {
+            "en": "Ritual",
+            "bg": "Ритуал"
+          },
+          "price": 130,
+          "most_booked": false,
+          "includes": [
+            {
+              "en": "The whole ritual in the church, about an hour",
+              "bg": "Целият ритуал в църквата, около час"
+            },
+            {
+              "en": "Family and godparent portraits",
+              "bg": "Портрети на семейството и кръстниците"
+            },
+            {
+              "en": "Online gallery",
+              "bg": "Онлайн галерия"
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Ritual + celebration",
+            "bg": "Ритуал + празник"
+          },
+          "price": 210,
+          "most_booked": true,
+          "includes": [
+            {
+              "en": "Everything in Ritual",
+              "bg": "Всичко от „Ритуал“"
+            },
+            {
+              "en": "The lunch or dinner after the church, 2–3 hours in total",
+              "bg": "Обядът или вечерята след църквата, общо 2–3 часа"
+            },
+            {
+              "en": "Portraits of the child before the ritual",
+              "bg": "Портрети на детето преди ритуала"
+            },
+            {
+              "en": "A first selection within days",
+              "bg": "Първа селекция до няколко дни"
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "With album",
+            "bg": "С албум"
+          },
+          "price": 330,
+          "most_booked": false,
+          "includes": [
+            {
+              "en": "Everything in Ritual + celebration",
+              "bg": "Всичко от „Ритуал + празник“"
+            },
+            {
+              "en": "A printed album for the family",
+              "bg": "Печатен албум за семейството"
+            },
+            {
+              "en": "A small copy for the godparents",
+              "bg": "Малко копие за кръстниците"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "title": {
+            "en": "Tell us the date and the church",
+            "bg": "Кажете ни дата и храм"
+          },
+          "text": {
+            "en": "Where and when, how many guests, and who matters most.",
+            "bg": "Къде и кога, колко гости и кои са най-важните хора."
+          }
+        },
+        {
+          "title": {
+            "en": "We work quietly",
+            "bg": "Работим тихо"
+          },
+          "text": {
+            "en": "No flash in the baby's face and no directing the priest. We photograph what really happens.",
+            "bg": "Без светкавица в лицето на бебето и без да режисираме свещеника. Снимаме това, което наистина се случва."
+          }
+        }
+      ],
+      "recent_photos": [
+        "Events/Baptism (1).webp",
+        "Events/Baptism (4).webp",
+        "Events/Baptism (2).webp",
+        "Events/Baptism (3).webp"
+      ]
+    },
+    {
+      "page": "birthdays",
+      "name": {
+        "en": "Birthdays & parties",
+        "bg": "Рождени дни и партита"
+      },
+      "from_price": 110,
+      "card_text": {
+        "en": "Kids' parties, 18th birthdays, anniversaries and private celebrations.",
+        "bg": "Детски партита, осемнайсети рождени дни, юбилеи и частни празници."
+      },
+      "photo": "photos/_site/parties-top.webp",
+      "photo_position": "50% 30%",
+      "gallery_category": "events",
+      "heading": {
+        "en": [
+          "The party,",
+          "the way it felt."
+        ],
+        "bg": [
+          "Партито,",
+          "както се усещаше."
+        ]
+      },
+      "intro": {
+        "en": "First birthdays, eighteenth birthdays, anniversaries and private parties. You enjoy your own party for once, and the next morning the photos prove it was as good as you remember.",
+        "bg": "Първи рождени дни, осемнайсети рождени дни, юбилеи и частни партита. Веднъж и ти се забавляваш на собствения си празник, а на сутринта снимките доказват, че е било толкова хубаво, колкото го помниш."
+      },
+      "packages": [
+        {
+          "name": {
+            "en": "Short",
+            "bg": "Кратък"
+          },
+          "price": 110,
+          "most_booked": false,
+          "includes": [
+            {
+              "en": "Up to 1 hour",
+              "bg": "До 1 час"
+            },
+            {
+              "en": "Guests, cake and group photos",
+              "bg": "Гости, торта и групови снимки"
+            },
+            {
+              "en": "Online gallery",
+              "bg": "Онлайн галерия"
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Party",
+            "bg": "Парти"
+          },
+          "price": 160,
+          "most_booked": true,
+          "includes": [
+            {
+              "en": "Up to 2 hours",
+              "bg": "До 2 часа"
+            },
+            {
+              "en": "Guests, cake and group photos",
+              "bg": "Гости, торта и групови снимки"
+            },
+            {
+              "en": "A first selection the next day",
+              "bg": "Първа селекция на другия ден"
+            },
+            {
+              "en": "Online gallery for all guests",
+              "bg": "Онлайн галерия за всички гости"
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Whole party",
+            "bg": "Целият празник"
+          },
+          "price": 240,
+          "most_booked": false,
+          "includes": [
+            {
+              "en": "Up to 4 hours",
+              "bg": "До 4 часа"
+            },
+            {
+              "en": "A portrait session of the birthday person",
+              "bg": "Портретна сесия на рожденика"
+            },
+            {
+              "en": "A first selection the next day",
+              "bg": "Първа селекция на другия ден"
+            },
+            {
+              "en": "Online gallery for all guests",
+              "bg": "Онлайн галерия за всички гости"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "title": {
+            "en": "Tell us about the party",
+            "bg": "Разкажи ни за партито"
+          },
+          "text": {
+            "en": "Date, place, number of guests and whether it is a surprise.",
+            "bg": "Дата, място, брой гости и дали е изненада."
+          }
+        },
+        {
+          "title": {
+            "en": "We blend in",
+            "bg": "Сливаме се с гостите"
+          },
+          "text": {
+            "en": "We arrive before the guests and stay as long as the party needs us.",
+            "bg": "Идваме преди гостите и оставаме толкова, колкото партито има нужда."
+          }
+        }
+      ],
+      "recent_photos": [
+        "photos/events/Parties = Партита/1.webp",
+        "photos/events/Parties = Партита/8.webp",
+        "photos/events/Parties = Партита/2.webp",
+        "photos/events/Parties = Партита/7.webp",
+        "photos/events/Parties = Партита/3.webp",
+        "photos/events/Parties = Партита/4.webp",
+        "photos/events/Parties = Партита/5.webp",
+        "photos/events/Parties = Партита/6.webp"
+      ]
+    },
+    {
+      "page": "events",
+      "name": {
+        "en": "Events",
+        "bg": "Събития"
+      },
+      "from_price": 120,
+      "card_text": {
+        "en": "Conferences, company parties, launches, festivals and car shows.",
+        "bg": "Конференции, фирмени партита, премиери, фестивали и автосъбори."
+      },
+      "photo": "Events/StartS (2).webp",
+      "photo_position": "50% 40%",
+      "gallery_category": "events",
+      "heading": {
+        "en": [
+          "Your event,",
+          "on the record."
+        ],
+        "bg": [
+          "Събитието ти,",
+          "документирано."
+        ]
+      },
+      "intro": {
+        "en": "If people gather for it, we photograph it. Conferences, company parties, launches, festivals and car shows, covered so the ones who missed it wish they had not.",
+        "bg": "Щом хора се събират за него, ние го снимаме. Конференции, фирмени партита, премиери, фестивали и автомобилни събори, заснети така, че който е пропуснал, да съжалява."
+      },
+      "packages": [
+        {
+          "name": {
+            "en": "One hour",
+            "bg": "Един час"
+          },
+          "price": 120,
+          "most_booked": false,
+          "includes": [
+            {
+              "en": "Up to 1 hour",
+              "bg": "До 1 час"
+            },
+            {
+              "en": "One photographer",
+              "bg": "Един фотограф"
+            },
+            {
+              "en": "Online gallery",
+              "bg": "Онлайн галерия"
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Two hours",
+            "bg": "Два часа"
+          },
+          "price": 190,
+          "most_booked": true,
+          "includes": [
+            {
+              "en": "Up to 2 hours",
+              "bg": "До 2 часа"
+            },
+            {
+              "en": "One photographer",
+              "bg": "Един фотограф"
+            },
+            {
+              "en": "10 photos the next day",
+              "bg": "10 снимки още на другия ден"
+            },
+            {
+              "en": "Online gallery",
+              "bg": "Онлайн галерия"
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Half day",
+            "bg": "Половин ден"
+          },
+          "price": 350,
+          "most_booked": false,
+          "includes": [
+            {
+              "en": "Up to 4 hours",
+              "bg": "До 4 часа"
+            },
+            {
+              "en": "One photographer",
+              "bg": "Един фотограф"
+            },
+            {
+              "en": "10 photos the next day",
+              "bg": "10 снимки още на другия ден"
+            },
+            {
+              "en": "Photos of sponsors and stands",
+              "bg": "Снимки на спонсори и щандове"
+            },
+            {
+              "en": "All photos within 3 days",
+              "bg": "Всички снимки до 3 дни"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "title": {
+            "en": "Send us the programme",
+            "bg": "Изпрати ни програмата"
+          },
+          "text": {
+            "en": "Date, venue, schedule and the moments you cannot afford to miss.",
+            "bg": "Дата, място, график и моментите, които не бива да се изпуснат."
+          }
+        },
+        {
+          "title": {
+            "en": "We are there before the doors open",
+            "bg": "Там сме преди да отворят вратите"
+          },
+          "text": {
+            "en": "We learn the light and the room first, then stay until the last guest leaves.",
+            "bg": "Първо опознаваме светлината и залата, после оставаме до последния гост."
+          }
+        }
+      ],
+      "recent_photos": [
+        "Events/StartS (1).webp",
+        "Events/StartS (3).webp",
+        "Events/StartS (4).webp",
+        "Events/StartH (1).webp",
+        "Events/StartH (2).webp",
+        "Events/StartH (4).webp",
+        "Events/Webit (1).webp",
+        "Events/StartH (3).webp"
+      ]
+    },
+    {
+      "page": "cars",
+      "name": {
+        "en": "Cars",
+        "bg": "Автомобили"
+      },
+      "from_price": 80,
+      "card_text": {
+        "en": "The hero frame, the details, the interior and the stance, on a location that suits the car.",
+        "bg": "Главният кадър, детайлите, интериорът и стойката, на локация, която подхожда на колата."
+      },
+      "photo": "Cars/Mercedes C63S (3).webp",
+      "photo_position": "50% 62%",
+      "gallery_category": "cars",
+      "heading": {
+        "en": [
+          "Your car,",
+          "as you see it."
+        ],
+        "bg": [
+          "Колата ти,",
+          "както я виждаш."
+        ]
+      },
+      "intro": {
+        "en": "You know that look back at the car after you park it. That is the photo we take. For owners, dealers, tuners and clubs, one car or a whole meet.",
+        "bg": "Знаеш онзи поглед назад към колата, след като я паркираш. Точно него снимаме. За собственици, автокъщи, тунери и клубове, за една кола или за цяла среща."
+      },
+      "packages": [
+        {
+          "name": {
+            "en": "Essential",
+            "bg": "Основен"
+          },
+          "price": 80,
+          "most_booked": false,
+          "includes": [
+            {
+              "en": "One location, about 45 minutes",
+              "bg": "Една локация, около 45 минути"
+            },
+            {
+              "en": "10 edited photos",
+              "bg": "10 обработени снимки"
+            },
+            {
+              "en": "Exterior and details",
+              "bg": "Екстериор и детайли"
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Full set",
+            "bg": "Пълен сет"
+          },
+          "price": 150,
+          "most_booked": true,
+          "includes": [
+            {
+              "en": "One location, about an hour and a half",
+              "bg": "Една локация, около час и половина"
+            },
+            {
+              "en": "20 edited photos",
+              "bg": "20 обработени снимки"
+            },
+            {
+              "en": "Exterior, details and interior",
+              "bg": "Екстериор, детайли и интериор"
+            },
+            {
+              "en": "Sunset or night light",
+              "bg": "Светлина по залез или през нощта"
+            },
+            {
+              "en": "Photos sized for listings and print",
+              "bg": "Снимки за обяви и печат"
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Full set + rolling",
+            "bg": "Пълен сет + движение"
+          },
+          "price": 250,
+          "most_booked": false,
+          "includes": [
+            {
+              "en": "Two locations",
+              "bg": "Две локации"
+            },
+            {
+              "en": "30 edited photos",
+              "bg": "30 обработени снимки"
+            },
+            {
+              "en": "Everything in Full set",
+              "bg": "Всичко от „Пълен сет“"
+            },
+            {
+              "en": "Rolling shots on the road",
+              "bg": "Кадри в движение"
+            },
+            {
+              "en": "A short vertical video",
+              "bg": "Кратко вертикално видео"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "title": {
+            "en": "Tell us about the car",
+            "bg": "Разкажи ни за колата"
+          },
+          "text": {
+            "en": "Model, colour, what you love about it and what the photos are for.",
+            "bg": "Модел, цвят, какво обичаш в нея и за какво са снимките."
+          }
+        },
+        {
+          "title": {
+            "en": "We pick the place and the light",
+            "bg": "Избираме място и светлина"
+          },
+          "text": {
+            "en": "Location and time of day decide half the photo, so we plan both with you.",
+            "bg": "Локацията и часът решават половината кадър, затова ги планираме заедно."
+          }
+        }
+      ],
+      "recent_photos": [
+        "Cars/Audi RS6 (1).webp",
+        "Cars/Audi RS6 (3).webp",
+        "Cars/G_Brabus_700 (4).webp",
+        "Cars/Mclaren (1).webp",
+        "Cars/Audi RS6 (4).webp",
+        "Cars/Mercedes C63S (1).webp",
+        "Cars/BMW M8 (2).webp",
+        "Cars/Mercedes C63S (5).webp"
+      ]
+    },
+    {
+      "page": "portraits",
+      "name": {
+        "en": "Portraits",
+        "bg": "Портрети"
+      },
+      "from_price": 110,
+      "card_text": {
+        "en": "Personal, couple, family and business sessions, outdoors or in the city.",
+        "bg": "Лични, семейни и бизнес сесии и сесии за двойки, сред природата или в града."
+      },
+      "photo": "People/Iva (2).webp",
+      "photo_position": "50% 8%",
+      "gallery_category": "portraits",
+      "heading": {
+        "en": [
+          "You,",
+          "on a good day."
+        ],
+        "bg": [
+          "Ти,",
+          "в най-добрия си ден."
+        ]
+      },
+      "intro": {
+        "en": "Personal sessions, couples, families, graduates and business portraits. Outdoors, in the city or wherever you feel like yourself. We talk you through it, so you never wonder what to do with your hands.",
+        "bg": "Лични фотосесии, двойки, семейства, абитуриенти и бизнес портрети. Сред природата, в града или там, където си себе си. Водим те през цялата сесия и не се чудиш какво да правиш с ръцете си."
+      },
+      "packages": [
+        {
+          "name": {
+            "en": "Mini",
+            "bg": "Мини"
+          },
+          "price": 110,
+          "most_booked": false,
+          "includes": [
+            {
+              "en": "About 30 minutes",
+              "bg": "Около 30 минути"
+            },
+            {
+              "en": "One location, one look",
+              "bg": "Една локация, една визия"
+            },
+            {
+              "en": "10 edited photos",
+              "bg": "10 обработени снимки"
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Classic",
+            "bg": "Класик"
+          },
+          "price": 150,
+          "most_booked": true,
+          "includes": [
+            {
+              "en": "About an hour",
+              "bg": "Около час"
+            },
+            {
+              "en": "Two looks or two locations",
+              "bg": "Две визии или две локации"
+            },
+            {
+              "en": "15–20 edited photos",
+              "bg": "15–20 обработени снимки"
+            },
+            {
+              "en": "Help with posing and outfits",
+              "bg": "Помощ с позите и тоалетите"
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Extended",
+            "bg": "Разширен"
+          },
+          "price": 210,
+          "most_booked": false,
+          "includes": [
+            {
+              "en": "About an hour and a half",
+              "bg": "Около час и половина"
+            },
+            {
+              "en": "Two looks or two locations",
+              "bg": "Две визии или две локации"
+            },
+            {
+              "en": "25–30 edited photos",
+              "bg": "25–30 обработени снимки"
+            },
+            {
+              "en": "Help with posing and outfits",
+              "bg": "Помощ с позите и тоалетите"
+            },
+            {
+              "en": "A set of printed photos",
+              "bg": "Комплект разпечатани снимки"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "title": {
+            "en": "Tell us what the photos are for",
+            "bg": "Кажи ни за какво са снимките"
+          },
+          "text": {
+            "en": "A birthday, a new job, a gift, or simply because it is time.",
+            "bg": "Рожден ден, нова работа, подарък или просто защото е време."
+          }
+        },
+        {
+          "title": {
+            "en": "One relaxed session",
+            "bg": "Една спокойна сесия"
+          },
+          "text": {
+            "en": "We start slow, find your good side and build from there.",
+            "bg": "Започваме бавно, намираме най-добрия ти ъгъл и градим оттам."
+          }
+        }
+      ],
+      "recent_photos": [
+        "People/Iva (1).webp",
+        "People/Lusi (4).webp",
+        "People/Iva (3).webp",
+        "People/Lusi (5).webp",
+        "People/Iva (4).webp",
+        "People/Lusi (1).webp",
+        "People/Iva (6).webp",
+        "People/Lusi (3).webp"
+      ]
+    },
+    {
+      "page": "drone",
+      "name": {
+        "en": "Property & drone",
+        "bg": "Имоти и дрон"
+      },
+      "from_price": 130,
+      "card_text": {
+        "en": "Interior photos of apartments and houses for sale, with drone footage when the property deserves it.",
+        "bg": "Интериорни снимки на апартаменти и къщи за продажба, с кадри от дрон, когато имотът го заслужава."
+      },
+      "photo": "photos/property/New apartment = Нов апартамент/2.webp",
+      "photo_position": "50% 55%",
+      "gallery_category": "property",
+      "heading": {
+        "en": [
+          "Property that",
+          "sells itself."
+        ],
+        "bg": [
+          "Имот, който",
+          "се продава сам."
+        ]
+      },
+      "intro": {
+        "en": "Bright, straight, honest interior photos for apartments and houses that are for sale or for rent. For bigger properties we add the outside and a drone.",
+        "bg": "Светли, прави и честни интериорни снимки за апартаменти и къщи, които се продават или отдават. За по-големите имоти добавяме екстериор и дрон."
+      },
+      "packages": [
+        {
+          "name": {
+            "en": "Apartment",
+            "bg": "Апартамент"
+          },
+          "price": 130,
+          "most_booked": false,
+          "includes": [
+            {
+              "en": "For an apartment or a small house for sale",
+              "bg": "За апартамент или малка къща за продажба"
+            },
+            {
+              "en": "10–15 interior photos",
+              "bg": "10–15 интериорни снимки"
+            },
+            {
+              "en": "Every room, bright and straight",
+              "bg": "Всяка стая, светла и с прави линии"
+            },
+            {
+              "en": "Sized for property listings",
+              "bg": "Подготвени за обяви за имоти"
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "House",
+            "bg": "Къща"
+          },
+          "price": 220,
+          "most_booked": true,
+          "includes": [
+            {
+              "en": "For a house or a large apartment",
+              "bg": "За къща или голям апартамент"
+            },
+            {
+              "en": "25–30 photos inside and outside",
+              "bg": "25–30 снимки отвътре и отвън"
+            },
+            {
+              "en": "The yard, the facade and the view",
+              "bg": "Дворът, фасадата и гледката"
+            },
+            {
+              "en": "Sized for property listings",
+              "bg": "Подготвени за обяви за имоти"
+            }
+          ]
+        },
+        {
+          "name": {
+            "en": "Property film",
+            "bg": "Имотен филм"
+          },
+          "price": 450,
+          "most_booked": false,
+          "includes": [
+            {
+              "en": "40 photos inside and outside",
+              "bg": "40 снимки отвътре и отвън"
+            },
+            {
+              "en": "Drone photos and video",
+              "bg": "Снимки и видео с дрон"
+            },
+            {
+              "en": "A 60-second edited video",
+              "bg": "Монтирано видео от 60 секунди"
+            },
+            {
+              "en": "Sized for property listings",
+              "bg": "Подготвени за обяви за имоти"
+            }
+          ]
+        }
+      ],
+      "steps": [
+        {
+          "title": {
+            "en": "Tell us about the property",
+            "bg": "Разкажи ни за имота"
+          },
+          "text": {
+            "en": "The address, the size and when it is free for an hour or two.",
+            "bg": "Адресът, площта и кога е свободен за час-два."
+          }
+        },
+        {
+          "title": {
+            "en": "We shoot it",
+            "bg": "Заснемаме го"
+          },
+          "text": {
+            "en": "Every room in good light, with straight lines and true colours. Tidy up, we handle the rest.",
+            "bg": "Всяка стая на добра светлина, с прави линии и верни цветове. Ти подреди, ние поемаме останалото."
+          }
+        }
+      ],
+      "recent_photos": [
+        "photos/property/New apartment = Нов апартамент/1.webp",
+        "photos/property/New apartment = Нов апартамент/3.webp",
+        "photos/property/New apartment = Нов апартамент/4.webp",
+        "photos/property/New apartment = Нов апартамент/5.webp",
+        "photos/property/New apartment = Нов апартамент/7.webp",
+        "photos/property/New apartment = Нов апартамент/6.webp",
+        "photos/property/New apartment = Нов апартамент/11.webp",
+        "Aerial/Aerial (5).webp"
+      ]
+    }
+  ],
+  "team": [
+    {
+      "name": {
+        "en": "Stefan Ivanov",
+        "bg": "Стефан Иванов"
+      },
+      "role": {
+        "en": "The one editing until 3 a.m.",
+        "bg": "Този, който обработва до 3 сутринта"
+      },
+      "photo": "stefan-ivanov.webp",
+      "photo_position": "50% 22%",
+      "instagram": "st.ivanov_",
+      "bio": {
+        "bg": "Стефан хвана апарата за забавление и така и не го остави: уикендите се превърнаха в пътувания само заради един кадър. След балове и кръщенета дойде START Summit, първото му истинско предизвикателство и най-трудната задача, с която се беше захващал. Тръгна си оттам с куп нови познанства и с повече научено, отколкото от всичко преди това.",
+        "en": "Stefan picked up a camera for fun and never really put it down: weekends turned into road trips just to find a frame. After proms and baptisms came START Summit, his first real challenge and the hardest job he had taken on. He left it with a crowd of new contacts and more lessons than everything before it had taught him."
+      }
+    },
+    {
+      "name": {
+        "en": "Martin Nalbantov",
+        "bg": "Мартин Налбантов"
+      },
+      "role": {
+        "en": "The one who says \"it'll work\"",
+        "bg": "Този, който казва „ще стане“"
+      },
+      "photo": "photographer-2.webp",
+      "photo_position": "50% 30%",
+      "bio": {
+        "bg": "Мартин започна да снима, докато пътува, за да донесе вкъщи нещо повече от магнитче за хладилника, но скоро в галерията му имаше повече коли, отколкото забележителности. BMW Събор 2026 го убеди окончателно, че това е неговата страст. Забелязва драскотина на джантата от 20 метра и е най-щастлив с апарат в ръка и нови хора наоколо.",
+        "en": "Martin started shooting while travelling, to bring home something more than a fridge magnet, but his gallery soon had more cars than landmarks. The BMW Meet 2026 settled it for good: this was his passion. He spots a scratch on a rim from 20 metres and is happiest with a camera in his hand and new people around."
+      },
+      "instagram": "m.nalbantovv"
+    },
+    {
+      "name": {
+        "en": "Filip Ivanov",
+        "bg": "Филип Иванов"
+      },
+      "role": {
+        "en": "The one with 4,000 frames from one event",
+        "bg": "Този с 4000 кадъра от едно събитие"
+      },
+      "photo": "filip-ivanov.webp",
+      "bio": {
+        "en": "Filip came to photography through cars: first he just wanted a better shot of them, then a better camera, then a better lens, and he has not stopped upgrading since. His big test was Webit, a full day and night of shooting under the heaviest workload he had seen, and he came out of it a different photographer.",
+        "bg": "Филип стигна до фотографията през колите: първо искаше просто по-добър кадър на тях, после по-добър апарат, после по-добър обектив и оттогава не е спрял да надгражда. Голямото му изпитание беше Webit, цял ден и цяла нощ снимане под най-голямото натоварване, което беше виждал, и оттам излезе друг фотограф."
+      },
+      "photo_position": "50% 25%",
+      "instagram": "phillipivanov"
+    },
+    {
+      "name": {
+        "en": "Hristo Gergov",
+        "bg": "Христо Гергов"
+      },
+      "role": {
+        "en": "The one who knows the DJ",
+        "bg": "Този, който знае диджея"
+      },
+      "photo": "photographer-4.webp",
+      "photo_position": "50% 12%",
+      "bio": {
+        "en": "Hristo grew up around people who shot for a living, so there was always a camera within reach. At home he has every piece of gear you need, and plenty you do not. Shooting proms taught him the thing he now does best: people in front of a lens are nervous, so first he becomes their friend, cracks a joke, and only then takes the photo.",
+        "bg": "Христо израсна сред хора, които снимат професионално, така че наоколо винаги имаше апарат под ръка. Вкъщи има всяка техника, която ти трябва, и доста, която не ти трябва. Баловете го научиха на това, в което днес е най-добър: хората пред обектива са притеснени, затова първо им става приятел, пуска някоя шега и чак тогава снима."
+      },
+      "instagram": "h.gergovv"
+    }
+  ],
+  "_how_team": "team: put the photo in next/assets/team/, then fill in name ({\"en\": \"...\", \"bg\": \"...\"}), role and photo. A member with a photo but \"name\": null shows as \"Photographer 2\" until you add the name. A member with neither shows as an empty frame."
+}

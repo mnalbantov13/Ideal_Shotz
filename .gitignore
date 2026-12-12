@@ -1,0 +1,13 @@
+photos/_originals/
+live/
+.claude/
+reports/
+research_notes/
+next/*.html
+next/bg/
+next/sitemap.xml
+next/robots.txt
+next/llms.txt
+next/_audit.js
+next/_lines.js
+__pycache__/
