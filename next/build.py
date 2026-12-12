@@ -352,7 +352,7 @@ def build(lang):
         if not m.get('photo'):   # a name but no photo yet
             box = f'<div class="member"{"" if full else " data-rv"}><b>{nm}</b><span>{role or t("Photo coming soon", "Снимката идва скоро")}</span></div>'
             return f'<div class="mcard" data-rv>{box}<p class="bio">{m["bio"][L]}</p></div>' if full and m.get('bio') else box.replace('class="member"', 'class="member" data-rv') if full else box
-        fig = (f'<figure class="member has"{"" if full else " data-rv"}><img src="{R}assets/team/{m["photo"]}" alt="{nm}, {t("photographer", "фотограф")}, Ideal Shotz" loading="lazy" style="object-position:{m.get("photo_position", "50% 30%")}">'
+        fig = (f'<figure class="member has"{"" if full else " data-rv"}><img src="{R}assets/team/{m["photo"]}?v=2" alt="{nm}, {t("photographer", "фотограф")}, Ideal Shotz" loading="lazy" style="object-position:{m.get("photo_position", "50% 30%")}">'
                f'<figcaption><b>{nm}</b>{f'<span>{role}</span>' if role else ''}</figcaption></figure>')
         if not full:
             return fig
@@ -371,14 +371,14 @@ def build(lang):
             on = ' on' if i == 1 else ''
             alt = f'{nm}, {t("photographer", "фотограф")}, Ideal Shotz'
             if m.get('photo'):
-                src = f'{R}assets/team/{m["photo"]}'
+                src = f'{R}assets/team/{m["photo"]}?v=2'
                 pos = m.get('photo_position', '50% 30%')
                 stage += f'<img class="{on.strip()}" src="{src}" alt="{alt}" style="object-position:{pos}">'
                 small = f'<img src="{src}" alt="" loading="lazy" style="object-position:{pos}">'
             else:
                 stage += f'<div class="crew-ph{on}"><img src="{R}assets/mark-white.png" alt=""><span>{t("Photo coming soon", "Снимката идва скоро")}</span></div>'
                 small = ''
-            thumbs += (f'<button type="button" class="{on.strip()}" aria-label="{nm}">' + (f'<img src="{R}assets/team/{m["photo"]}" alt="" loading="lazy" style="object-position:{m.get("photo_position", "50% 30%")}">' if m.get('photo') else f'<img class="ph" src="{R}assets/mark-white.png" alt="">') + '</button>')
+            thumbs += (f'<button type="button" class="{on.strip()}" aria-label="{nm}">' + (f'<img src="{R}assets/team/{m["photo"]}?v=2" alt="" loading="lazy" style="object-position:{m.get("photo_position", "50% 30%")}">' if m.get('photo') else f'<img class="ph" src="{R}assets/mark-white.png" alt="">') + '</button>')
             ig = m.get('instagram')
             more = (small + (f'<p>{m["bio"][L]}</p>' if m.get('bio') else '')
                     + (f'<a class="ig" href="https://www.instagram.com/{ig}/" target="_blank" rel="noopener">@{ig}</a>' if ig else ''))
