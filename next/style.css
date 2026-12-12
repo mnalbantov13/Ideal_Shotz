@@ -1128,14 +1128,28 @@ body{overflow-x:clip}
   .crew.pinned .crew-stage{max-height:calc(100vh - var(--pad) - 120px)}
 }
 
-/* closing section: the yellow frame is sized from the height of the window, so all four corners are on screen at once under the top bar */
-.s-outro{padding-top:clamp(56px,9vh,120px);padding-bottom:clamp(56px,9vh,120px)}
-.empty{padding:clamp(30px,6.5vh,76px) clamp(20px,5vw,80px)}
-.empty h2{margin-top:clamp(10px,1.8vh,18px);font-size:clamp(2.1rem,min(8.6vw,11.5vh),7.4rem)}
-.empty .lead{margin-top:clamp(12px,2.4vh,24px)}
-.empty .cta{margin-top:clamp(18px,3.4vh,36px)}
+/* closing section: photo and text keep their size; only the four yellow corners sit closer to the text, so they are all on screen at once under the top bar */
+.s-outro .empty .br.a,.s-outro .empty .br.b{top:calc(clamp(54px,9vw,120px) - 34px)}
+.s-outro .empty .br.c,.s-outro .empty .br.d{bottom:calc(clamp(54px,9vw,120px) - 34px)}
+/* a shorter footer */
+.foot{padding-bottom:calc(var(--pad) + 14px);line-height:1.4}
+.f-top{padding:clamp(22px,3.4vh,36px) var(--gut) clamp(18px,2.8vh,30px);gap:clamp(20px,3vw,48px)}
+.f-brand img{height:46px}
+.f-brand p{margin:8px 0 12px;font-size:1.25rem}
+.f-col{gap:4px}
+.f-col h4{margin-bottom:4px}
+.f-col h4.gap{margin-top:10px}
+.f-edge i{height:7px;margin:5px 0}
+.f-bot{padding-top:12px}
+.f-up{padding:4px 0}
 
 /* the top bar is always there, so nothing pinned or centred may sit under it on short laptop screens */
 .copy-a h1{font-size:clamp(2rem,min(9.6vw,16.5vh),8.6rem)}
 @media (min-width:821px){ .copy-a{top:calc(50% + 22px)} }
 @media (min-width:861px){ .strip-stage{padding-top:calc(var(--pad) + 84px)} }
+
+@media (min-width:901px){
+  .f-top{grid-template-columns:1.1fr 1.7fr .8fr 1fr}
+  .f-top>.f-col:nth-child(2){display:grid;grid-template-columns:1fr 1fr;gap:4px 24px;align-content:start}
+  .f-top>.f-col:nth-child(2) h4{grid-column:1 / -1}
+}
