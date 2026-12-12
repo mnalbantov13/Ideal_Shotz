@@ -22,7 +22,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "LocalBusiness", "@id": "https://idealshotz.com/#business", "name": "Ideal Shotz", "url": "https://idealshotz.com/", "image": "https://idealshotz.com/assets/mark-white.png", "logo": "https://idealshotz.com/assets/mark-white.png", "telephone": "+359879947120", "email": "shotz.ideal@gmail.com", "priceRange": "€€", "description": "A team of four photographers based in Sofia, Bulgaria: weddings, proms, baptisms, parties, corporate events, cars, portraits and property.", "address": {"@type": "PostalAddress", "addressLocality": "Sofia", "addressCountry": "BG"}, "areaServed": [{"@type": "City", "name": "Sofia"}, {"@type": "Country", "name": "Bulgaria"}], "knowsLanguage": ["bg", "en"], "foundingDate": "2021", "sameAs": ["https://www.instagram.com/ideal_shotz/", "https://www.tiktok.com/@ideal_shotz", "https://www.facebook.com/people/Ideal-Shotz/100094473528096/"], "founder": [{"@type": "Person", "name": "Stefan Ivanov", "jobTitle": "Photographer", "sameAs": ["https://www.instagram.com/st.ivanov_/"]}, {"@type": "Person", "name": "Martin Nalbantov", "jobTitle": "Photographer", "sameAs": ["https://www.instagram.com/m.nalbantovv/"]}, {"@type": "Person", "name": "Filip Ivanov", "jobTitle": "Photographer", "sameAs": ["https://www.instagram.com/phillipivanov/"]}, {"@type": "Person", "name": "Hristo Gergov", "jobTitle": "Photographer", "sameAs": ["https://www.instagram.com/h.gergovv/"]}]}]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=1797104773">
+<link rel="stylesheet" href="style.css?v=1797105280">
 </head>
 <body class="is-loading" data-page="about">
 
@@ -59,8 +59,8 @@ function pick(i){if(st){var y=st.start+(i+.5)/rows.length*(st.end-st.start);if(w
 rows.forEach(function(r,i){r.querySelector('button').addEventListener('click',function(){pick(i)})});
 th.forEach(function(b,i){b.addEventListener('click',function(){pick(i)})});
 window.addEventListener('load',function(){if(!window.gsap||!window.ScrollTrigger||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-gsap.matchMedia().add('(min-width:821px) and (min-height:760px)',function(){
-c.classList.add('pinned');st=ScrollTrigger.create({trigger:c,start:function(){var h=document.querySelector('.hud-bar');return 'top '+((h?h.offsetHeight:90)+28)+'px'},end:function(){return '+='+Math.round(innerHeight*1.5)},pin:true,anticipatePin:1,
+gsap.matchMedia().add('(min-width:821px) and (min-height:540px)',function(){
+c.classList.add('pinned');st=ScrollTrigger.create({trigger:c,start:function(){var h=document.querySelector('.hud-bar');return 'top '+((h?h.offsetHeight:90)+(innerHeight<760?12:28))+'px'},end:function(){return '+='+Math.round(innerHeight*1.5)},pin:true,anticipatePin:1,
 onUpdate:function(s){show(Math.min(rows.length-1,Math.floor(s.progress*rows.length)));c.style.setProperty('--p',s.progress)}});
 return function(){st=null;c.classList.remove('pinned');c.style.removeProperty('--p')}})})})();</script>
   </section>
@@ -97,6 +97,6 @@ return function(){st=null;c.classList.remove('pinned');c.style.removeProperty('-
 <script src="vendor/gsap.min.js"></script>
 <script src="vendor/ScrollTrigger.min.js"></script>
 <script src="vendor/lenis.min.js"></script>
-<script src="core.js?v=1797104773"></script><script>IS.start(tl => tl.from(".page-head > *", {y: 40, opacity: 0, filter: "blur(10px)", duration: .9, stagger: .1, ease: "power3.out"}, "-=0.7"));</script>
+<script src="core.js?v=1797105280"></script><script>IS.start(tl => tl.from(".page-head > *", {y: 40, opacity: 0, filter: "blur(10px)", duration: .9, stagger: .1, ease: "power3.out"}, "-=0.7"));</script>
 </body>
 </html>

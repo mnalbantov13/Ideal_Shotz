@@ -392,8 +392,8 @@ function pick(i){if(st){var y=st.start+(i+.5)/rows.length*(st.end-st.start);if(w
 rows.forEach(function(r,i){r.querySelector('button').addEventListener('click',function(){pick(i)})});
 th.forEach(function(b,i){b.addEventListener('click',function(){pick(i)})});
 window.addEventListener('load',function(){if(!window.gsap||!window.ScrollTrigger||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-gsap.matchMedia().add('(min-width:821px) and (min-height:760px)',function(){
-c.classList.add('pinned');st=ScrollTrigger.create({trigger:c,start:function(){var h=document.querySelector('.hud-bar');return 'top '+((h?h.offsetHeight:90)+28)+'px'},end:function(){return '+='+Math.round(innerHeight*1.5)},pin:true,anticipatePin:1,
+gsap.matchMedia().add('(min-width:821px) and (min-height:540px)',function(){
+c.classList.add('pinned');st=ScrollTrigger.create({trigger:c,start:function(){var h=document.querySelector('.hud-bar');return 'top '+((h?h.offsetHeight:90)+(innerHeight<760?12:28))+'px'},end:function(){return '+='+Math.round(innerHeight*1.5)},pin:true,anticipatePin:1,
 onUpdate:function(s){show(Math.min(rows.length-1,Math.floor(s.progress*rows.length)));c.style.setProperty('--p',s.progress)}});
 return function(){st=null;c.classList.remove('pinned');c.style.removeProperty('--p')}})})})();</script>""")
     team_full = crew()
