@@ -1127,3 +1127,15 @@ body{overflow-x:clip}
   .crew.pinned .crew-more .ig{margin-bottom:12px}
   .crew.pinned .crew-stage{max-height:calc(100vh - var(--pad) - 120px)}
 }
+
+/* closing section: the yellow frame is sized from the height of the window, so all four corners are on screen at once under the top bar */
+.s-outro{padding-top:clamp(56px,9vh,120px);padding-bottom:clamp(56px,9vh,120px)}
+.empty{padding:clamp(30px,6.5vh,76px) clamp(20px,5vw,80px)}
+.empty h2{margin-top:clamp(10px,1.8vh,18px);font-size:clamp(2.1rem,min(8.6vw,11.5vh),7.4rem)}
+.empty .lead{margin-top:clamp(12px,2.4vh,24px)}
+.empty .cta{margin-top:clamp(18px,3.4vh,36px)}
+
+/* the top bar is always there, so nothing pinned or centred may sit under it on short laptop screens */
+.copy-a h1{font-size:clamp(2rem,min(9.6vw,16.5vh),8.6rem)}
+@media (min-width:821px){ .copy-a{top:calc(50% + 22px)} }
+@media (min-width:861px){ .strip-stage{padding-top:calc(var(--pad) + 84px)} }

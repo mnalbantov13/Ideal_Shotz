@@ -15,7 +15,6 @@
   document.body.insertAdjacentHTML('afterbegin', `
 <canvas id="iris" aria-hidden="true"></canvas>
 <div class="hud">
-  <i class="hud-c c1"></i><i class="hud-c c2"></i><i class="hud-c c3"></i><i class="hud-c c4"></i>
   <div class="hud-bar"></div>
   <a class="hud-tl" href="index.html" aria-label="Ideal Shotz"><img src="${R}assets/mark.png" alt=""><b>Ideal Shotz</b></a>
   <nav class="hud-nav" aria-label="${T.menu}">${T.nav.slice(1).map(l => { const top = `<a class="${l[2] === page || (l[3] && l[3].some(x => x[0] === page + '.html')) ? 'here' : ''}" href="${l[0]}"${l[3] ? ' aria-haspopup="true"' : ''}>${l[1]}</a>`;

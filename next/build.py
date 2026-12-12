@@ -109,7 +109,7 @@ def build(lang):
     link = lambda s: s['slug'] + '.html'
 
     cfg = dict(lang=lang, R=R, S=S, phone1=PHONE1, email=EMAIL, t=dict(
-        menu=t('Menu', 'Меню'), close=t('Close', 'Затвори'), book=t('Book a shoot', 'Запази сесия'),
+        menu=t('Menu', 'Меню'), close=t('Close', 'Затвори'), book=t('Book a shoot', 'Направи запитване'),
         nav=[['index.html', t('Home', 'Начало'), 'home'],
              ['services.html', t('Services', 'Услуги'), 'services', [[link(s), t(s['name']), th(s['hero']), s['price'], t(s['card']).replace('{bronze}', str(PROM['bronze']))] for s in SERVICES],
               dict(label=t('What we shoot', 'Какво снимаме'), all=t('All services and prices', 'Всички услуги и цени'), frm=t('from', 'от'))],
@@ -156,7 +156,7 @@ def build(lang):
                          'Ideal Shotz са четирима приятели от София, които от 2021 г. снимат балове, сватби, събития и автомобили в България и чужбина.')),
         'contact.html': (t('Contact a photographer in Sofia | Ideal Shotz', 'Контакти: фотограф в София | Ideal Shotz'),
                          t(f'Book a photographer in Sofia. Call {PHONE1[0]}, write to {EMAIL} or send a short booking form. We reply within a day.',
-                           f'Запази фотограф в София. Обади се на {PHONE1[0]}, пиши на {EMAIL} или изпрати кратка заявка. Отговаряме до един ден.')),
+                           f'Търсиш фотограф в София? Обади се на {PHONE1[0]}, пиши на {EMAIL} или изпрати запитване. Отговаряме до един ден.')),
     }
     for s in SERVICES:
         pr = prices(s)
@@ -201,13 +201,13 @@ def build(lang):
              t(f'The {pop_name} package is our most booked one. It includes: ', f'Пакет „{pop_name}“ е най-търсеният ни. Включва: ') + '; '.join(x[0].lower() + x[1:] for x in pop_items) + '.'),
             (t('What if none of the packages fits?', 'Ами ако никой пакет не ми пасва?'),
              t('Choose "Custom package" in the booking form, tick everything you want and describe it. We send you an offer made for you.',
-               'Избери „Пакет по поръчка“ във формата за заявка, отбележи всичко, което искаш, и го опиши. Изпращаме ти оферта точно за теб.')),
+               'Избери „Пакет по поръчка“ във формата за запитване, отбележи всичко, което искаш, и го опиши. Изпращаме ти оферта точно за теб.')),
             (t('Do you shoot outside Sofia?', 'Снимате ли извън София?'),
              t('Yes. We are based in Sofia and travel anywhere in Bulgaria and abroad. Travel outside Sofia is added to the price and you see it before you confirm.',
-               'Да. Базирани сме в София и пътуваме навсякъде в България и в чужбина. Транспортът извън София се добавя към цената и го виждаш, преди да потвърдиш.')),
-            (t('How do I book?', 'Как да запазя?'),
+               'Да. Ние сме от София и пътуваме навсякъде в България и в чужбина. Транспортът извън София се добавя към цената и го виждаш, преди да потвърдиш.')),
+            (t('How do I book?', 'Как да запазя дата?'),
              t(f'Send the short booking form on this site or call {PHONE1[0]}. Sending the form is free and not binding. Within a day we confirm the date and send you the final price.',
-               f'Изпрати кратката заявка в сайта или се обади на {PHONE1[0]}. Изпращането е безплатно и не те обвързва. До един ден потвърждаваме датата и ти изпращаме крайната цена.')),
+               f'Изпрати запитване през сайта или се обади на {PHONE1[0]}. Изпращането е безплатно и не те обвързва с нищо. До един ден потвърждаваме датата и ти изпращаме крайната цена.')),
             (t('How do we receive the photos?', 'Как получаваме снимките?'),
              t('Every photo is edited by hand and delivered in an online gallery that you can download and share.',
                'Всяка снимка се обработва ръчно и се предава в онлайн галерия, която можеш да свалиш и споделиш.')),
@@ -320,7 +320,7 @@ def build(lang):
 
     def outro(key, label, h, em, lead, primary=None):
         bg, bpos = OUT[key]
-        p = primary or ('contact.html', t('Book a shoot', 'Запази сесия'))
+        p = primary or ('contact.html', t('Book a shoot', 'Направи запитване'))
         return f'''  <section class="s-outro" id="book">
     <div class="outro-bg" aria-hidden="true"><img src="{img(bg)}" alt="" loading="lazy" style="object-position:{bpos}"></div>
     <div class="empty">{BR}
@@ -341,7 +341,7 @@ def build(lang):
                "The work has taken us from school yards in Sofia to Gumball 3000, Webit and START Summit, and to cities like Rome, Vienna and Kyoto. Wherever it is, we work the same way: we stay out of the way, edit every photo by hand and tell you the price before you say yes."],
               ["Ideal Shotz започна през януари 2021 г. с четирима приятели от София. Вече снимахме всеки уикенд и качвахме снимките в интернет. Хората започнаха да питат и хобито се превърна в работа.",
                "Никога не се разделихме на роли. При нас няма „човекът за сватби“ и „човекът за коли“: всеки от нас снима всичко, от кръщене в неделя сутрин до автосреща същата вечер. И когато ни наемеш, идва един от нас четиримата. Никога не изпращаме външен фотограф.",
-               "Името е обещанието: идеалният кадър всеки път, от идеалните хора за задачата. А Z-то е там, за да не ни объркаш с никой друг.",
+               "Името казва всичко: идеалният кадър всеки път, от точните хора за него. А Z-то е там, за да не ни объркаш с никой друг.",
                "Работата ни е водила от училищни дворове в София до Gumball 3000, Webit и START Summit и до градове като Рим, Виена и Киото. Където и да е, работим по един и същ начин: не пречим, обработваме всяка снимка ръчно и ти казваме цената, преди да кажеш „да“."])
     def member(i, m, full=False):
         if not m.get('name') and not m.get('photo'):
@@ -424,7 +424,7 @@ return function(){st=null;c.classList.remove('pinned');c.style.removeProperty('-
     reel = [('chat', t('You write to us', 'Пишеш ни'), t('Tell us the date and the idea. A message or a call is enough, and we reply within a day.', 'Казваш ни дата и идея. Едно съобщение или обаждане стига, а ние отговаряме до един ден.'), 'P'),
             ('plan', t('We plan it together', 'Планираме заедно'), t('Place, hour, light and outfits. You know the price before anything is booked.', 'Място, час, светлина и тоалети. Знаеш цената, преди да сме запазили каквото и да е.'), 'P'),
             ('shoot', t('We shoot', 'Снимаме'), t('We come to you, in Sofia or anywhere else. You enjoy the day, we take care of the photos.', 'Идваме при теб, в София или където и да е. Ти се радваш на деня, ние мислим за снимките.'), 'L'),
-            ('edit', t('We edit by hand', 'Обработваме на ръка'), t('Every photo is edited one by one. No filters thrown over the whole set.', 'Всяка снимка се обработва поотделно. Без филтър, хвърлен върху всички.'), 'P'),
+            ('edit', t('We edit by hand', 'Обработваме на ръка'), t('Every photo is edited one by one. No filters thrown over the whole set.', 'Всяка снимка се обработва поотделно. Без един филтър за всички.'), 'P'),
             ('gal', t('You get your gallery', 'Получаваш галерията'), t('An online gallery to download and share with everyone, and a printed album if you want one.', 'Онлайн галерия за сваляне и споделяне с всички, а ако искаш, и печатен албум.'), 'P')]
     strip = ''.join(f'<a class="fr {o}" href="contact.html"><div class="fr-art" aria-hidden="true">{art[a]}</div><div class="fr-cap"><span>{i + 1:02d}</span><b>{h}</b><i>{c}</i></div></a>' for i, (a, h, c, o) in enumerate(reel))
     packs = [('Bronze', t('3 photoshoots, edited photos of your choice, all shots digital.', '3 фотосесии, обработени снимки по избор, всички кадри в дигитален формат.')),
@@ -463,7 +463,7 @@ return function(){st=null;c.classList.remove('pinned');c.style.removeProperty('-
       <header class="strip-head">
         <div><p class="label">{t('How it works', 'Как работим')}</p>
           <h2 class="h2 sm" style="margin-top:16px">{t('From your message', 'От съобщението')} <em>{t('to your photos.', 'до снимките.')}</em></h2></div>
-        <a class="btn solid" href="contact.html">{t('Book a shoot →', 'Запази сесия →')}</a>
+        <a class="btn solid" href="contact.html">{t('Book a shoot →', 'Направи запитване →')}</a>
       </header>
       <div class="strip" id="strip"><div class="strip-track">{strip}
         <a class="fr fr-end" href="contact.html"><span>{t('Is your date still free?', 'Свободна ли е твоята дата?')}</span><b>{t('Ask us →', 'Попитай ни →')}</b></a>
@@ -480,7 +480,7 @@ return function(){st=null;c.classList.remove('pinned');c.style.removeProperty('-
       </div>
       <div>
         <p class="label" data-rv>{t('Prom season', 'Сезон на баловете')}</p>
-        <h2 class="h2" data-rv style="margin-top:18px">{t('Your prom,', 'Твоят бал,')} <em>{t('kept.', 'запазен.')}</em></h2>
+        <h2 class="h2" data-rv style="margin-top:18px">{t('Your prom,', 'Твоят бал,')} <em>{t('kept.', 'уловен.')}</em></h2>
         <p class="lead" data-rv style="margin-top:20px">{t('Three photoshoots (day, night and the prom itself) at an outdoor location you choose, with every shot delivered digitally.', 'Три фотосесии (дневна, нощна и от самия бал) на избрано от вас място на открито, с всички кадри в дигитален формат.')}</p>
         <div class="packs">{''.join(f'<div class="pack" data-rv><h3>{n}</h3><p>{d}</p><div class="price"><span class="pre">{FROM}</span>€{PROM[n.lower()]}<small>{per}</small></div></div>' for n, d in packs)}</div>
         <a class="btn solid" href="prom.html" data-rv>{t('See full packages →', 'Виж пакетите →')}</a>
@@ -525,7 +525,7 @@ return function(){st=null;c.classList.remove('pinned');c.style.removeProperty('-
          f'''  <header class="page-head">
     <p class="label">{t('Services', 'Услуги')}</p>
     <h1 class="h-svc" style="margin-top:18px">{t('What you can', 'Какво можеш да')} <em>{t('book.', 'запазиш.')}</em></h1>
-    <p class="lead">{t('Eight kinds of shoots, each with its own page: what you get, how it works and what it costs. Pick the one that sounds like your day.', 'Осем вида снимки, всеки със своя страница: какво получаваш, как работим и колко струва. Избери този, който звучи като твоя ден.')}</p>
+    <p class="lead">{t('Eight kinds of shoots, each with its own page: what you get, how it works and what it costs. Pick the one that sounds like your day.', 'Осем вида снимки, всеки със своя страница: какво получаваш, как работим и колко струва. Избери това, което ти трябва.')}</p>
   </header>
   <section class="scards">{cards}
   </section>
@@ -587,7 +587,7 @@ return function(){st=null;c.classList.remove('pinned');c.style.removeProperty('-
 
     def custom_cta(href):
         return f"""
-    <div class="custom-cta" data-rv><div><h3>{t('None of these fits?', 'Никой не ти пасва?')}</h3><p>{t('Put together a custom package: tick what you want, describe it, and we send you an offer.', 'Сглоби пакет по поръчка: отбележи какво искаш, опиши го и ти изпращаме оферта.')}</p></div>
+    <div class="custom-cta" data-rv><div><h3>{t('None of these fits?', 'Нито един не ти пасва?')}</h3><p>{t('Put together a custom package: tick what you want, describe it, and we send you an offer.', 'Направи си пакет по поръчка: отбележи какво искаш, опиши го и ти изпращаме оферта.')}</p></div>
       <a class="btn" href="{href}">{CUSTOM} →</a></div>
     <p class="fine" data-rv>{PRICE_NOTE}</p>"""
 
@@ -644,7 +644,7 @@ return function(){st=null;c.classList.remove('pinned');c.style.removeProperty('-
     </header>
   </section>
 {''.join(sec[k] for k in ('packs', 'steps', 'work'))}{faq_html(s)}
-{outro(s['slug'], t(s['name']), t("Let's", 'Да'), t('shoot.', 'снимаме.'), t('Tell us the date and what you have in mind. We reply within a day.', 'Кажи ни дата и какво си намислил. Отговаряме до един ден.'), (ask, t('Book a shoot', 'Запази сесия')))}''',
+{outro(s['slug'], t(s['name']), t("Let's", 'Да'), t('shoot.', 'снимаме.'), t('Tell us the date and what you have in mind. We reply within a day.', 'Кажи ни дата и какво си намислил. Отговаряме до един ден.'), (ask, t('Book a shoot', 'Направи запитване')))}''',
              'services', CORE + f'<script>window.SHOTS = {json.dumps(shots, ensure_ascii=False)};</script><script src="{R}service.js"></script>', book=ask)
 
     # ------------------------------------------------------------ PROM
@@ -660,8 +660,8 @@ return function(){st=null;c.classList.remove('pinned');c.style.removeProperty('-
     <img src="{img('Prom_Hero.webp')}" alt="{t('A graduating class celebrating', 'Абитуриентски клас празнува')}">
     <header class="page-head">
       <p class="label"><a href="services.html">{t('Services', 'Услуги')}</a> / {t('Proms', 'Балове')}</p>
-      <h1 class="h-svc" style="margin-top:18px">{t('Your prom,', 'Твоят бал,')} <em>{t('kept.', 'запазен.')}</em></h1>
-      <p class="lead">{t('Capture your most special day with professional photos and videos. Three photoshoots, one album, and a class that will look at it for decades.', 'Резервирай сега и си осигури незабравими кадри от своя бал. Три фотосесии, един албум и клас, който ще го разглежда десетилетия.')}</p>
+      <h1 class="h-svc" style="margin-top:18px">{t('Your prom,', 'Твоят бал,')} <em>{t('kept.', 'уловен.')}</em></h1>
+      <p class="lead">{t('Capture your most special day with professional photos and videos. Three photoshoots, one album, and a class that will look at it for decades.', 'Балът е една вечер, а снимките остават. Три фотосесии, един албум и клас, който ще го разглежда десетилетия.')}</p>
     </header>
   </section>
   <section class="sec" id="packages">
@@ -679,7 +679,7 @@ return function(){st=null;c.classList.remove('pinned');c.style.removeProperty('-
     <ol class="steps">{''.join(f'<li data-rv><h4>{a}</h4><p>{b}</p></li>' for a, b in psteps)}</ol>
   </section>
   <section class="sec" id="prom-work">
-    <header class="sec-head head-row"><div><p class="label" data-rv>{t('Our work from proms', 'Нашата работа от балове')}</p><h2 class="h2" data-rv style="margin-top:18px">{t('Get', 'Вдъхнови')} <em>{t('inspired.', 'се.')}</em></h2></div>
+    <header class="sec-head head-row"><div><p class="label" data-rv>{t('Our work from proms', 'Нашата работа от балове')}</p><h2 class="h2" data-rv style="margin-top:18px">{t('Get', 'Виж как')} <em>{t('inspired.', 'изглежда.')}</em></h2></div>
       <a class="btn" href="gallery.html#prom" data-rv>{t('Full gallery →', 'Цялата галерия →')}</a></header>
     <div class="tabs"><button type="button" class="on" data-set="prom">{t('Prom', 'Балове')}</button><button type="button" data-set="albums">{t('Albums', 'Албуми')}</button></div>
     <div class="mini" id="mini"></div>
@@ -736,7 +736,7 @@ return function(){st=null;c.classList.remove('pinned');c.style.removeProperty('-
     <ul class="facts" style="margin-top:0">
       <li data-rv><b>2021</b><span>{t('Shooting together since January', 'Снимаме заедно от януари')}</span></li>
       <li data-rv><b>4</b><span>{t('Photographers on the team', 'Фотографи в екипа')}</span></li>
-      <li data-rv><b>{len(SERVICES)}</b><span>{t('Kinds of shoots you can book', 'Вида снимки, които можеш да запазиш')}</span></li>
+      <li data-rv><b>{len(SERVICES)}</b><span>{t('Kinds of shoots you can book', 'Вида снимки, които правим')}</span></li>
       <li data-rv><b>{len(places)}+</b><span>{t('Cities and places we have shot in', 'Града и места, където сме снимали')}</span></li>
     </ul>
   </section>
@@ -759,7 +759,7 @@ return function(){st=null;c.classList.remove('pinned');c.style.removeProperty('-
     <p class="label been-l" data-rv>{t('Stamps in the passport', 'Печати в паспорта')}</p>
     <div class="stamps" data-rv>{stamps}</div>
   </section>
-{outro('about', t('Work with us', 'Работи с нас'), t('Say', 'Кажи'), t('hello.', 'здравей.'), t('Tell us about your day and we will tell you how we would shoot it.', 'Разкажи ни за твоя ден и ще ти кажем как бихме го заснели.'))}''',
+{outro('about', t('Work with us', 'Работи с нас'), t('Say', 'Да се'), t('hello.', 'запознаем.'), t('Tell us about your day and we will tell you how we would shoot it.', 'Разкажи ни за своя ден и ще ти кажем как бихме го заснели.'))}''',
          'about', INTRO)
 
     # ------------------------------------------------------------ FORMS
@@ -773,11 +773,11 @@ return function(){st=null;c.classList.remove('pinned');c.style.removeProperty('-
           <label>{t('Last name', 'Фамилия')}<input name="lastName" autocomplete="family-name" placeholder="{t('E.g. Ivanova', 'Напр. Иванова')}" required></label></div>
         <div class="f-row"><label>{t('Email', 'Имейл')}<input type="email" name="email" autocomplete="email" placeholder="name@example.com" required></label>
           <label>{t('Phone number', 'Телефон')}<input type="tel" name="phone" autocomplete="tel" placeholder="+359 88 123 4567" required></label></div>"""
-    reach_sm = f"""<div class="reach sm"><div><h4>{t('Rather talk?', 'Предпочиташ да говорим?')}</h4><a href="tel:{PHONE1[1]}">{PHONE1[0]}</a><a href="mailto:{EMAIL}">{EMAIL}</a></div></div>"""
+    reach_sm = f"""<div class="reach sm"><div><h4>{t('Rather talk?', 'Предпочиташ да се чуем?')}</h4><a href="tel:{PHONE1[1]}">{PHONE1[0]}</a><a href="mailto:{EMAIL}">{EMAIL}</a></div></div>"""
 
     def ticket(title, rows, note):
         return f"""<aside class="bk-side"><div class="tk" data-rv>
-        <p class="tk-top"><span>Ideal Shotz</span><span>{t('Your booking', 'Твоята заявка')}</span></p>
+        <p class="tk-top"><span>Ideal Shotz</span><span>{t('Your booking', 'Твоето запитване')}</span></p>
         <h3>{title}</h3>
         <dl>{''.join(f'<div><dt>{a}</dt><dd id="{i}">—</dd></div>' for a, i in rows)}</dl>
         <p class="tk-note">{note}</p>
@@ -845,13 +845,13 @@ return function(){st=null;c.classList.remove('pinned');c.style.removeProperty('-
         pk += custom_card()
         rows = ''.join(('<div class="f-row">' + ''.join(field(f) for f in r) + '</div>') if len(r) > 1 else field(r[0]) for r in B['rows'])
         has_date = any(f[1].rstrip('!') == 'date' for r in B['rows'] for f in r)
-        book_cfg = dict(form_cfg, send=t('Get an offer', 'Получи оферта'), ok=t('Request sent. We will get back to you within a day to confirm.', 'Заявката е изпратена. До един ден ще се свържем с теб за потвърждение.'))
-        page(f"book-{s['slug']}.html", f"{t('Book', 'Запази')}: {t(s['name'])} | Ideal Shotz",
-             t(f"Book {s['name'][0].lower()} photography with Ideal Shotz. Pick a package, tell us the details and we reply within a day.", f"Запази фотография с Ideal Shotz: {s['name'][1].lower()}. Избери пакет, кажи ни подробностите и отговаряме до един ден."),
+        book_cfg = dict(form_cfg, send=t('Get an offer', 'Изпрати запитването'), ok=t('Request sent. We will get back to you within a day to confirm.', 'Запитването е изпратено. До един ден ще се свържем с теб.'))
+        page(f"book-{s['slug']}.html", f"{t('Book', 'Запитване')}: {t(s['name'])} | Ideal Shotz",
+             t(f"Book {s['name'][0].lower()} photography with Ideal Shotz. Pick a package, tell us the details and we reply within a day.", f"Запитване за фотография с Ideal Shotz: {s['name'][1].lower()}. Избери пакет, кажи ни подробностите и отговаряме до един ден."),
              f"""  <section class="page-hero bk-hero">
     <img src="{img(s['hero'])}" alt="{t(s['name'])}" style="object-position:{s['pos']}">
     <header class="page-head">
-      <p class="label"><a href="{link(s)}">{t(s['name'])}</a> / {t('Booking', 'Заявка')}</p>
+      <p class="label"><a href="{link(s)}">{t(s['name'])}</a> / {t('Booking', 'Запитване')}</p>
       <h1 class="h-svc" style="margin-top:18px">{hh[0]} <em>{hh[1]}</em></h1>
       <p class="lead">{t('Three short steps. Nothing is paid now: we check the date and come back to you within a day with a confirmation and a final price.', 'Три кратки стъпки. Сега не се плаща нищо: проверяваме датата и до един ден ти връщаме потвърждение и крайна цена.')}</p>
     </header>
@@ -869,14 +869,14 @@ return function(){st=null;c.classList.remove('pinned');c.style.removeProperty('-
         </div>
         <div class="bk-step" role="group"><h3 class="bk-h"><span>03</span>{t('About you', 'За теб')}</h3>
           {about_you}
-          <label>{t('Anything else we should know', 'Нещо друго, което да знаем')}{opt}<textarea name="message" rows="4" placeholder="{t('Ideas, timing, questions…', 'Идеи, часове, въпроси…')}"></textarea></label>
+          <label>{t('Anything else we should know', 'Нещо друго, което трябва да знаем')}{opt}<textarea name="message" rows="4" placeholder="{t('Ideas, timing, questions…', 'Идеи, часове, въпроси…')}"></textarea></label>
         </div>
         <p class="f-err" id="ferr" hidden>{t('Please fill in every field. Only the last box is optional.', 'Моля, попълни всички полета. Само последното е по желание.')}</p>
         <button class="btn solid" type="submit">{book_cfg['send']}</button>
       </form>
       <p class="f-msg" id="fmsg" hidden></p>
     </div>
-    {ticket(t(s['name']), [(t('Package', 'Пакет'), 'sumPack'), (t('Price', 'Цена'), 'sumPrice')] + ([(t('Date', 'Дата'), 'sumDate')] if has_date else []), t('Starting price. Sending this is free and not binding: within a day we confirm the date and send the final price, with travel and extras included.', 'Начална цена. Изпращането е безплатно и не те обвързва: до един ден потвърждаваме датата и изпращаме крайната цена с включени транспорт и екстри.'))}
+    {ticket(t(s['name']), [(t('Package', 'Пакет'), 'sumPack'), (t('Price', 'Цена'), 'sumPrice')] + ([(t('Date', 'Дата'), 'sumDate')] if has_date else []), t('Starting price. Sending this is free and not binding: within a day we confirm the date and send the final price, with travel and extras included.', 'Начална цена. Изпращането е безплатно и не те обвързва с нищо: до един ден потвърждаваме датата и изпращаме крайната цена с включени транспорт и екстри.'))}
   </section>""",
              'services', EMAILJS + CORE + f'<script>window.FORM = {json.dumps(book_cfg, ensure_ascii=False)};</script><script src="{R}mail.js"></script><script src="{R}forms.js"></script>',
              book='#form')
@@ -886,17 +886,17 @@ return function(){st=null;c.classList.remove('pinned');c.style.removeProperty('-
         href = 'prom-register.html' if s['slug'] == 'prom' else f"book-{s['slug']}.html"
         return f'<a href="{href}" data-rv><img src="{th(s["hero"])}" alt="" loading="lazy"><b>{t(s["name"])}</b><i aria-hidden="true">→</i></a>'
     page('contact.html', t('Contact — Ideal Shotz', 'Контакти — Ideal Shotz'),
-         t('Book a shoot with Ideal Shotz. Call, write or send the form and we reply within a day.', 'Запази сесия с Ideal Shotz. Обади се, пиши или изпрати формата и ще отговорим до един ден.'),
+         t('Book a shoot with Ideal Shotz. Call, write or send the form and we reply within a day.', 'Направи запитване към Ideal Shotz. Обади се, пиши или изпрати формата и ще отговорим до един ден.'),
          f"""  <section class="page-hero bk-hero">
     <img src="{img('DJI_0349.webp')}" alt="" style="object-position:50% 50%">
     <header class="page-head">
       <p class="label">{t('Contact', 'Контакти')}</p>
       <h1 class="h-svc" style="margin-top:18px">{t("Let's", 'Да')} <em>{t('talk.', 'поговорим.')}</em></h1>
-      <p class="lead">{t('Booking a shoot? Pick the service and you get a short form made for it. For anything else, write to us below.', 'Запазваш сесия? Избери услугата и получаваш кратка форма точно за нея. За всичко друго ни пиши по-долу.')}</p>
+      <p class="lead">{t('Booking a shoot? Pick the service and you get a short form made for it. For anything else, write to us below.', 'Искаш да запазиш дата? Избери услугата и попълни кратката форма за нея. За всичко друго ни пиши по-долу.')}</p>
     </header>
   </section>
   <section class="sec">
-    <header class="sec-head"><p class="label" data-rv>{t('Book a shoot', 'Запази сесия')}</p><h2 class="h2 sm" data-rv>{t('What are we', 'Какво ще')} <em>{t('shooting?', 'снимаме?')}</em></h2></header>
+    <header class="sec-head"><p class="label" data-rv>{t('Book a shoot', 'Направи запитване')}</p><h2 class="h2 sm" data-rv>{t('What are we', 'Какво ще')} <em>{t('shooting?', 'снимаме?')}</em></h2></header>
     <div class="bk-pick">{''.join(pick_card(s) for s in SERVICES)}</div>
   </section>
   <section class="sec split form-sec" id="write">
@@ -969,7 +969,7 @@ return function(){st=null;c.classList.remove('pinned');c.style.removeProperty('-
       </form>
       <p class="f-msg" id="fmsg" hidden></p>
     </div>
-    {ticket(t('Proms', 'Балове'), [(t('Package', 'Пакет'), 'sumPack'), (t('Students', 'Абитуриенти'), 'sumN'), (t('Total', 'Общо'), 'sumTotal')], t('Starting prices. Sending this is free and not binding: we call you within a day to plan the shoots and confirm the final price.', 'Начални цени. Изпращането е безплатно и не те обвързва: до един ден ти се обаждаме, за да планираме сесиите и да потвърдим крайната цена.'))}
+    {ticket(t('Proms', 'Балове'), [(t('Package', 'Пакет'), 'sumPack'), (t('Students', 'Абитуриенти'), 'sumN'), (t('Total', 'Общо'), 'sumTotal')], t('Starting prices. Sending this is free and not binding: we call you within a day to plan the shoots and confirm the final price.', 'Начални цени. Изпращането е безплатно и не те обвързва с нищо: до един ден ти се обаждаме, за да планираме сесиите и да потвърдим крайната цена.'))}
   </section>""",
          'services', EMAILJS + CORE + f'<script>window.FORM = {json.dumps(reg_cfg, ensure_ascii=False)};</script><script src="{R}mail.js"></script><script src="{R}forms.js"></script>', book='#form')
 
@@ -979,7 +979,7 @@ return function(){st=null;c.classList.remove('pinned');c.style.removeProperty('-
          f'''  <header class="page-head">
     <p class="label">{t('Gallery', 'Галерия')}</p>
     <h1 style="margin-top:18px">{t('The', 'Нашата')} <em>{t('work.', 'работа.')}</em></h1>
-    <p class="lead">{t('Pick a category, then an album. Tap any photo to see it full screen.', 'Избери категория, после албум. Докосни снимка, за да я видиш на цял екран.')}</p>
+    <p class="lead">{t('Pick a category, then an album. Tap any photo to see it full screen.', 'Избери категория, после албум. Натисни снимка, за да я видиш на цял екран.')}</p>
   </header>
   <div class="filters" id="filters" role="tablist"></div>
   <div class="cats" id="cats"></div>
