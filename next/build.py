@@ -2,7 +2,7 @@
 """Generates every page of the new Ideal Shotz site in English (next/) and Bulgarian (next/bg/).
 Run:  python build.py        Edit the texts below, run again, reload the browser.
 Every text is a pair: (English, Bulgarian)."""
-import os, json
+import os, json, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 # make-live.py sets this: the pages are then written to that folder, laid out the way the real domain serves them (pages and photos side by side)
@@ -38,6 +38,56 @@ for _d in C['services']:
                   shots=_d.get('recent_photos', []))
     SERVICES.append(_s)
 VER = str(int(__import__('time').time()))
+
+# Big photos on the pages (headers, cards, backgrounds) get a 1400 px copy: images/M/... and photos/_m/...
+# Phones and cards load that one; a wide screen still gets the full photo in the page header.
+MED_W = 1400
+_med_cache = {}
+def medium(p):
+    """p is a path from the main folder (images/... or photos/...). Returns (path of the copy, width of the original) or None."""
+    if p in _med_cache:
+        return _med_cache[p]
+    res = None
+    src = os.path.join(HERE, '..', p)
+    if '/Thumb/' not in p and '/_thumbs/' not in p and '/M/' not in p and '/_m/' not in p and os.path.exists(src):
+        try:
+            from PIL import Image
+            with Image.open(src) as im:
+                w = im.width
+                if w > MED_W * 1.25:
+                    mp = p.replace('images/', 'images/M/', 1) if p.startswith('images/') else p.replace('photos/', 'photos/_m/', 1)
+                    dst = os.path.join(HERE, '..', mp)
+                    if not os.path.exists(dst) or os.path.getmtime(dst) < os.path.getmtime(src):
+                        os.makedirs(os.path.dirname(dst), exist_ok=True)
+                        c = im.convert('RGB'); c.thumbnail((MED_W, 100000), Image.LANCZOS); c.save(dst, 'WEBP', quality=74, method=6)
+                    # a copy that is not clearly lighter than the photo itself is pointless: use the photo
+                    if os.path.getsize(dst) < os.path.getsize(src) * 0.75:
+                        res = (mp, w)
+                    else:
+                        os.remove(dst)
+        except ImportError:
+            pass
+    _med_cache[p] = res
+    return res
+
+def lighter(html, S):
+    """Points every big <img> of a page at its smaller copy. The page header keeps the full photo for wide screens."""
+    first = [True]
+    def one(mm):
+        tag, src = mm.group(0), mm.group(1)
+        if not src.startswith(S) or 'srcset' in tag:
+            return tag
+        got = medium(src[len(S):])
+        if not got:
+            return tag
+        mp, w = got
+        u = lambda x: (S + x).replace(' ', '%20')
+        if 'loading="lazy"' in tag:
+            return tag.replace('src="' + src + '"', 'src="' + S + mp + '" decoding="async"')
+        pr = ' fetchpriority="high"' if first[0] else ''
+        first[0] = False
+        return tag.replace('src="' + src + '"', f'src="{S + mp}" srcset="{u(mp)} {MED_W}w, {u(src[len(S):])} {w}w" sizes="100vw"{pr}')
+    return re.sub(r'<img\b[^>]*?\bsrc="([^"]+)"[^>]*>', one, html)
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;800&display=swap" rel="stylesheet">')
@@ -207,7 +257,7 @@ def build(lang):
 <link rel="alternate" hreflang="en" href="{en_url}">
 <link rel="alternate" hreflang="bg" href="{bg_url}">
 <link rel="alternate" hreflang="x-default" href="{en_url}">
-<link rel="icon" type="image/png" href="{R}assets/mark-white.png">
+<link rel="icon" href="{R}assets/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="96x96" href="{R}assets/favicon.png"><link rel="icon" type="image/png" sizes="192x192" href="{R}assets/icon-192.png"><link rel="apple-touch-icon" href="{R}assets/apple-touch-icon.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Ideal Shotz">
 <meta property="og:locale" content="{'en_US' if en else 'bg_BG'}">
@@ -236,7 +286,7 @@ def build(lang):
 <link rel="stylesheet" href="{R}style.css">
 </head>
 <body class="is-loading" data-page="{key}">
-{'<div class="loader" aria-hidden="true"><img src="' + R + 'assets/mark-white.png" alt=""><p>' + t("Capturing life's beautiful moments", 'Улавяме важното от живота ви') + '</p></div>' if loader else ''}
+{'<div class="loader" aria-hidden="true"><img src="' + R + 'assets/mark.png" alt="" width="123" height="160"><p>' + t("Capturing life's beautiful moments", 'Улавяме важното от живота ви') + '</p></div>' if loader else ''}
 <main>
 {body}
 </main>
@@ -249,6 +299,7 @@ def build(lang):
 </body>
 </html>
 '''
+        html = lighter(html, S)
         for name in ('style.css', 'core.js', 'home.js', 'service.js', 'forms.js', 'mail.js', 'gallery.js'):   # so browsers never show a stale copy
             html = html.replace(name + '"', name + '?v=' + VER + '"')
         with open(os.path.join(out, fname), 'w', encoding='utf-8', newline='\n') as f:
@@ -957,7 +1008,7 @@ with open(os.path.join(DEST, '404.html'), 'w', encoding='utf-8', newline='\n') a
 <meta name="theme-color" content="#070606">
 <meta name="robots" content="noindex">
 <title>Page not found | Ideal Shotz</title>
-<link rel="icon" href="{_P}assets/mark-white.png">
+<link rel="icon" href="{_P}assets/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="96x96" href="{_P}assets/favicon.png"><link rel="apple-touch-icon" href="{_P}assets/apple-touch-icon.png">
 {FONTS}
 <style>
 *{{box-sizing:border-box;margin:0}}
@@ -994,8 +1045,8 @@ html[lang=en] .go[data-l=en],html[lang=bg] .go[data-l=bg],html[lang=en] .logo[da
 <body>
 <div class="bg"></div>
 <div class="top">
-  <a class="logo" href="{_P}index.html" data-l="en"><img src="{_P}assets/mark-white.png" alt=""><span>Ideal Shotz</span></a>
-  <a class="logo" href="{_P}bg/index.html" data-l="bg"><img src="{_P}assets/mark-white.png" alt=""><span>Ideal Shotz</span></a>
+  <a class="logo" href="{_P}index.html" data-l="en"><img src="{_P}assets/mark.png" alt=""><span>Ideal Shotz</span></a>
+  <a class="logo" href="{_P}bg/index.html" data-l="bg"><img src="{_P}assets/mark.png" alt=""><span>Ideal Shotz</span></a>
   <p class="lang"><a id="len" href="#">EN</a> / <a id="lbg" href="#">BG</a></p>
 </div>
 <main>

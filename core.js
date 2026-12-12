@@ -17,7 +17,7 @@
 <div class="hud">
   <i class="hud-c c1"></i><i class="hud-c c2"></i><i class="hud-c c3"></i><i class="hud-c c4"></i>
   <div class="hud-bar"></div>
-  <a class="hud-tl" href="index.html" aria-label="Ideal Shotz"><img src="${R}assets/mark-white.png" alt=""><b>Ideal Shotz</b></a>
+  <a class="hud-tl" href="index.html" aria-label="Ideal Shotz"><img src="${R}assets/mark.png" alt=""><b>Ideal Shotz</b></a>
   <nav class="hud-nav" aria-label="${T.menu}">${T.nav.slice(1).map(l => { const top = `<a class="${l[2] === page || (l[3] && l[3].some(x => x[0] === page + '.html')) ? 'here' : ''}" href="${l[0]}"${l[3] ? ' aria-haspopup="true"' : ''}>${l[1]}</a>`;
     if (!l[3]) return top;
     const D = l[4] || {}, cur = Math.max(0, l[3].findIndex(x => x[0] === page + '.html'));
@@ -27,7 +27,7 @@
         <div class="dd-list">${l[3].map((x, i) => `<a class="dd-a${x[0] === page + '.html' ? ' here' : ''}" href="${x[0]}" data-i="${i}"><i>0${i + 1}</i><b>${x[1]}</b>${x[3] ? `<em>${D.frm || ''} €${x[3]}</em>` : ''}</a>`).join('')}</div>
       </div>
       <div class="dd-right">
-        <div class="dd-pic">${l[3].map((x, i) => `<img class="${i === cur ? 'on' : ''}" src="${x[2]}" alt="" loading="lazy">`).join('')}<s class="k1"></s><s class="k2"></s><s class="k3"></s><s class="k4"></s></div>
+        <div class="dd-pic">${l[3].map((x, i) => `<img class="${i === cur ? 'on' : ''}" data-src="${x[2]}" alt="">`).join('')}<s class="k1"></s><s class="k2"></s><s class="k3"></s><s class="k4"></s></div>
         <p class="dd-cap">${l[3][cur][4] || ''}</p>
       </div>
     </div></div></div></div>`; }).join('')}</nav>
@@ -61,7 +61,7 @@
     foot.innerHTML = `
   <div class="f-top">
     <div class="f-brand">
-      <img src="${R}assets/mark-white.png" alt="Ideal Shotz">
+      <img src="${R}assets/mark.png" alt="Ideal Shotz">
       <p>${T.city}</p>
       <a class="btn solid" href="${contact}">${T.book}</a>
     </div>
@@ -252,7 +252,8 @@
   var subs = ((window.CFG.t.nav.filter(function (l) { return l[3]; })[0] || [])[3]) || [];
   function show(i) { pics.forEach(function (p, j) { p.classList.toggle('on', j === i); }); if (subs[i]) cap.textContent = subs[i][4] || ''; }
   items.forEach(function (a, i) { a.addEventListener('mouseenter', function () { show(i); }); a.addEventListener('focus', function () { show(i); }); });
-  function open(on) { hud.classList.toggle('dd-open', on); }
+  var loaded = false;   // the eight photos are fetched the first time the panel opens, not on every page load
+  function open(on) { if (on && !loaded) { loaded = true; pics.forEach(function (p) { p.src = p.dataset.src; }); } hud.classList.toggle('dd-open', on); }
   dd.addEventListener('mouseenter', function () { open(true); }); dd.addEventListener('mouseleave', function () { open(false); });
   dd.addEventListener('focusin', function () { open(true); }); dd.addEventListener('focusout', function () { if (!dd.contains(document.activeElement)) open(false); });
 })();
