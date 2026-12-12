@@ -33,5 +33,8 @@ for f in ('gallery-data.js', 'image-sizes.js', 'CNAME'):
 shutil.copytree(os.path.join(ROOT, 'images'), os.path.join(LIVE, 'images'))
 shutil.copytree(os.path.join(ROOT, 'photos'), os.path.join(LIVE, 'photos'), ignore=shutil.ignore_patterns('_originals'))
 
+# GitHub Pages skips folders that start with an underscore (photos/_thumbs) unless this file is there
+open(os.path.join(LIVE, '.nojekyll'), 'w').close()
+
 size = sum(os.path.getsize(os.path.join(d, f)) for d, _, fs in os.walk(LIVE) for f in fs)
 print('live/ is ready:', round(size / 1048576), 'MB')
